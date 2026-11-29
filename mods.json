@@ -2515,6 +2515,11 @@
         "text": true,
         "thumbnail": true
     },
+    "portable-fuelled-power": {
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "power-grid-comb-optimizer": {
         "text": true,
         "thumbnail": true
