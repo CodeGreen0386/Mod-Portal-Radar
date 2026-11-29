@@ -2638,6 +2638,10 @@
         "text": true,
         "thumbnail": true
     },
+    "real-steam": {
+        "text": true,
+        "thumbnail": true
+    },
     "remote-view-favorites": {
         "code": true,
         "text": true,
