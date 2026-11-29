@@ -2510,6 +2510,10 @@
         "text": true,
         "thumbnail": true
     },
+    "power-grid-comb-optimizer": {
+        "text": true,
+        "thumbnail": true
+    },
     "power-logistics": {
         "text": true,
         "thumbnail": true
