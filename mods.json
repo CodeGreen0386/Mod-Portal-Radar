@@ -903,6 +903,10 @@
         "text": true,
         "thumbnail": true
     },
+    "advanced-industrial-loaders": {
+        "text": true,
+        "thumbnail": true
+    },
     "advanced-radar-network": {
         "code": true,
         "graphics": true,
