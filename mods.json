@@ -1971,6 +1971,9 @@
         "code": true,
         "text": true
     },
+    "interplanetery-trains": {
+        "thumbnail": true
+    },
     "interstellar-progression-overhaul": {
         "text": true,
         "thumbnail": true
