@@ -2708,6 +2708,10 @@
         "text": true,
         "thumbnail": true
     },
+    "republic-at-war": {
+        "code": true,
+        "text": true
+    },
     "request-only-platforms": {
         "thumbnail": true
     },
