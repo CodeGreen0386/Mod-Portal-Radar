@@ -2465,6 +2465,10 @@
         "text": true,
         "thumbnail": true
     },
+    "planetary-pipes": {
+        "text": true,
+        "thumbnail": true
+    },
     "planets-japanese": {
         "text": true
     },
