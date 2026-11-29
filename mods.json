@@ -508,6 +508,10 @@
         "code": true,
         "text": true
     },
+    "Timed-Evolution-BY-Alex": {
+        "text": true,
+        "thumbnail": true
+    },
     "TrainContainer": {
         "thumbnail": true
     },
