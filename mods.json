@@ -1715,6 +1715,11 @@
     "filter-combinator-improved": {
         "code": true
     },
+    "filtered-9x9-steel-chest": {
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "fireproof-land-mines-2-0-port": {
         "thumbnail": true
     },
