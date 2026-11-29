@@ -161,6 +161,10 @@
         "text": true,
         "thumbnail": true
     },
+    "Egyptorio": {
+        "code": true,
+        "graphics": true
+    },
     "ElectricElementFurnace": {
         "graphics": true,
         "text": true,
