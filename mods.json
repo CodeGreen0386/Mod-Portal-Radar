@@ -1674,6 +1674,9 @@
         "text": true,
         "thumbnail": true
     },
+    "factory-tweaks": {
+        "thumbnail": true
+    },
     "factoryplanner-tweaks": {
         "text": true,
         "thumbnail": true
