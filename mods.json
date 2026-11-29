@@ -1724,6 +1724,10 @@
         "text": true,
         "thumbnail": true
     },
+    "forgeworks-dimensional-industry": {
+        "text": true,
+        "thumbnail": true
+    },
     "forgeworks-railforge": {
         "text": true,
         "thumbnail": true
