@@ -1967,6 +1967,11 @@
         "text": true,
         "thumbnail": true
     },
+    "inserter-hover-throughput": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "integrated-orbital-strike-system": {
         "text": true,
         "thumbnail": true
