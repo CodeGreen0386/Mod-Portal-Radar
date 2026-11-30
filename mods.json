@@ -2392,6 +2392,10 @@
     "oxygen_survival_climate": {
         "thumbnail": true
     },
+    "parallel-research-lanes": {
+        "text": true,
+        "thumbnail": true
+    },
     "particle-trails": {
         "text": true,
         "thumbnail": true
