@@ -2560,6 +2560,10 @@
         "code": true,
         "text": true
     },
+    "production-plus": {
+        "code": true,
+        "text": true
+    },
     "production-ratio": {
         "thumbnail": true
     },
