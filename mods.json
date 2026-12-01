@@ -251,6 +251,10 @@
         "text": true,
         "thumbnail": true
     },
+    "HeavyExpensivePlaceables": {
+        "code": true,
+        "text": true
+    },
     "Hephaestus": {
         "code": true,
         "thumbnail": true
