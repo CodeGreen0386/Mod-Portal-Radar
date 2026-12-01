@@ -221,6 +221,9 @@
         "text": true,
         "thumbnail": true
     },
+    "FilterHelperExt": {
+        "text": true
+    },
     "ForeverMine": {
         "code": true,
         "text": true,
@@ -3316,6 +3319,9 @@
     "vesta_k2so_ammonia_fix": {
         "text": true,
         "thumbnail": true
+    },
+    "viktor-glorious-evolution-en": {
+        "code": true
     },
     "viktor-glorious-evolution": {
         "code": true
