@@ -2725,6 +2725,9 @@
         "text": true,
         "thumbnail": true
     },
+    "razi-rocket-reusability": {
+        "text": true
+    },
     "ready-to-shoot-2": {
         "text": true,
         "thumbnail": true
