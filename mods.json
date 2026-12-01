@@ -2272,6 +2272,9 @@
         "text": true,
         "thumbnail": true
     },
+    "modpack-bandaid-fixes": {
+        "text": true
+    },
     "mods-patch": {
         "thumbnail": true
     },
