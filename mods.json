@@ -3303,6 +3303,10 @@
         "text": true,
         "thumbnail": true
     },
+    "warp-train": {
+        "text": true,
+        "thumbnail": true
+    },
     "water-ford": {
         "code": true,
         "graphics": true,
