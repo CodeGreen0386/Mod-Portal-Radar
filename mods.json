@@ -1948,6 +1948,10 @@
         "graphics": true,
         "thumbnail": true
     },
+    "handcraft-shopping-list": {
+        "code": true,
+        "text": true
+    },
     "hattorio": {
         "code": true,
         "text": true
