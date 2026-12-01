@@ -2144,6 +2144,9 @@
         "code": true,
         "thumbnail": true
     },
+    "machine-logistics-distributor": {
+        "thumbnail": true
+    },
     "machine-swapper": {
         "code": true,
         "text": true
