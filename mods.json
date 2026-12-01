@@ -2818,6 +2818,10 @@
         "text": true,
         "thumbnail": true
     },
+    "redox-flow-battery-base": {
+        "text": true,
+        "thumbnail": true
+    },
     "remote-view-favorites": {
         "code": true,
         "text": true,
