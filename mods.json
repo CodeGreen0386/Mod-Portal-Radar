@@ -1313,6 +1313,10 @@
     "bufferminer": {
         "text": true
     },
+    "bulk-materials": {
+        "code": true,
+        "thumbnail": true
+    },
     "cadmium": {
         "graphics": true,
         "text": true,
