@@ -2062,6 +2062,10 @@
         "code": true,
         "thumbnail": true
     },
+    "k2so_mega_radar": {
+        "text": true,
+        "thumbnail": true
+    },
     "krastorio2-vanilla-plates": {
         "graphics": true,
         "thumbnail": true
