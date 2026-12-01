@@ -537,6 +537,10 @@
     "Transport_Drones_Continued_Fixed": {
         "text": true
     },
+    "Turret_Shields": {
+        "text": true,
+        "thumbnail": true
+    },
     "UPS-silos": {
         "code": true,
         "text": true,
