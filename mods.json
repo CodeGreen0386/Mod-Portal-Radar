@@ -3062,6 +3062,10 @@
         "text": true,
         "thumbnail": true
     },
+    "team-starts-expanded": {
+        "text": true,
+        "thumbnail": true
+    },
     "tech-cards-retexture-AI-powered": {
         "graphics": true,
         "thumbnail": false
