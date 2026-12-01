@@ -2718,11 +2718,19 @@
         "text": true,
         "thumbnail": true
     },
+    "real-rain": {
+        "text": true,
+        "thumbnail": true
+    },
     "real-smoke": {
         "text": true,
         "thumbnail": true
     },
     "real-steam": {
+        "text": true,
+        "thumbnail": true
+    },
+    "real-wind": {
         "text": true,
         "thumbnail": true
     },
