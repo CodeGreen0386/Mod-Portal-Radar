@@ -2614,6 +2614,10 @@
         "text": true,
         "thumbnail": true
     },
+    "quality-handcraft": {
+        "text": true,
+        "thumbnail": true
+    },
     "quality-platform-upgrades": {
         "text": true,
         "thumbnail": true
