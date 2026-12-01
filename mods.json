@@ -2664,6 +2664,9 @@
         "text": true,
         "thumbnail": true
     },
+    "pyColdChainLogistics": {
+        "text": true
+    },
     "py_ai_speed_module": {
         "code": true,
         "text": true,
