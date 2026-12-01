@@ -2395,6 +2395,10 @@
         "code": true,
         "graphics": true
     },
+    "nuclear-program": {
+        "code": true,
+        "text": true
+    },
     "nulla-cerys-radiation-fix": {
         "thumbnail": true
     },
