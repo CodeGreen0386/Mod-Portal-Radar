@@ -2681,6 +2681,10 @@
         "text": true,
         "thumbnail": true
     },
+    "quick-turret-priorities": {
+        "code": true,
+        "text": true
+    },
     "quiet-little-foundry-blue": {
         "thumbnail": true
     },
