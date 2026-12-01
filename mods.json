@@ -1418,6 +1418,10 @@
     "control-your-rods-fork": {
         "text": true
     },
+    "crashed-ship-warp": {
+        "text": true,
+        "thumbnail": true
+    },
     "crop-spray": {
         "code": true,
         "text": true
