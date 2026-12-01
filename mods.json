@@ -2718,6 +2718,10 @@
         "text": true,
         "thumbnail": true
     },
+    "real-smoke": {
+        "text": true,
+        "thumbnail": true
+    },
     "real-steam": {
         "text": true,
         "thumbnail": true
