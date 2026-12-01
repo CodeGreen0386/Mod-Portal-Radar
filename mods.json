@@ -1716,6 +1716,10 @@
         "code": true,
         "text": true
     },
+    "factory-consumption-tracker": {
+        "text": true,
+        "thumbnail": true
+    },
     "factory-extensions": {
         "text": true,
         "thumbnail": true
