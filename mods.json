@@ -2226,6 +2226,13 @@
     "military-core": {
         "text": true
     },
+    "military-heavy-tanks": {
+        "audio": true,
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "military-mlrs": {
         "code": true,
         "graphics": true,
