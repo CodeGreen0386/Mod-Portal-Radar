@@ -1684,6 +1684,10 @@
         "code": true,
         "text": true
     },
+    "factorissimo3-exclusively": {
+        "code": true,
+        "text": true
+    },
     "factory-extensions": {
         "text": true,
         "thumbnail": true
