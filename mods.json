@@ -925,6 +925,9 @@
     "aai-loaders-stacking-filtering-bob": {
         "text": true
     },
+    "acid-weapons": {
+        "thumbnail": true
+    },
     "adjustable-quality": {
         "code": true,
         "text": true,
