@@ -2626,6 +2626,9 @@
         "text": true,
         "thumbnail": true
     },
+    "py-atmospheric-oxygen": {
+        "text": true
+    },
     "py-better-caravans": {
         "code": true,
         "text": true,
