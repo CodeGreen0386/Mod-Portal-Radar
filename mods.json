@@ -772,6 +772,10 @@
         "text": true,
         "thumbnail": true
     },
+    "WhistleStopRevived": {
+        "text": true,
+        "thumbnail": true
+    },
     "YAIM904-d01b-1x1-entities": {
         "text": true
     },
