@@ -3308,6 +3308,9 @@
         "code": true,
         "text": true
     },
+    "unblock": {
+        "thumbnail": true
+    },
     "underground-heat-pipe-reborn": {
         "text": true
     },
