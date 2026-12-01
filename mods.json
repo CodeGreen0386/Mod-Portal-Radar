@@ -1672,6 +1672,9 @@
         "text": true,
         "thumbnail": true
     },
+    "factorio-gpt-autopilot": {
+        "other": true
+    },
     "factorio-light-space-age": {
         "text": true,
         "thumbnail": true
