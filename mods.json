@@ -2882,6 +2882,10 @@
     "shixi-chinese": {
         "thumbnail": true
     },
+    "shm-orbital-logistics": {
+        "code": true,
+        "text": true
+    },
     "shortcut-trash": {
         "thumbnail": true
     },
