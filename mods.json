@@ -2152,6 +2152,11 @@
         "code": true,
         "text": true
     },
+    "living-blueprints": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "loaders-modernized-integrations": {
         "thumbnail": true
     },
