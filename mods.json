@@ -2154,6 +2154,11 @@
         "text": true,
         "thumbnail": true
     },
+    "landing-party": {
+        "code": true,
+        "graphics": true,
+        "text": true
+    },
     "laser-fence": {
         "code": true,
         "text": true,
