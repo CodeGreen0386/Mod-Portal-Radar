@@ -1431,6 +1431,10 @@
         "graphics": true,
         "thumbnail": true
     },
+    "cd-solar-calc": {
+        "code": true,
+        "text": true
+    },
     "character-control": {
         "code": true,
         "graphics": true,
