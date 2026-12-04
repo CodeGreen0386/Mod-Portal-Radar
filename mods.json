@@ -1712,6 +1712,10 @@
         "code": true,
         "other": true
     },
+    "factorio-transport-tycoon": {
+        "graphics": true,
+        "thumbnail": true
+    },
     "factorio_llm_use": {
         "code": true,
         "text": true,
