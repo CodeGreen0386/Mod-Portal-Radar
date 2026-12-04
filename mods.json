@@ -1797,6 +1797,9 @@
     "faster-rocket-animations": {
         "text": true
     },
+    "faster-start": {
+        "thumbnail": true
+    },
     "fiber-optics": {
         "code": true,
         "graphics": true,
