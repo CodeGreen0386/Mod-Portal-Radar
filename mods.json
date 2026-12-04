@@ -2885,6 +2885,9 @@
         "text": true,
         "thumbnail": true
     },
+    "resource-planner": {
+        "text": true
+    },
     "resources-anywhere-plus": {
         "thumbnail": true
     },
