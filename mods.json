@@ -446,6 +446,10 @@
     "Robocharger_Extreme": {
         "thumbnail": true
     },
+    "Rustara": {
+        "code": true,
+        "graphics": true
+    },
     "Sceatorio-Natural-Spawns": {
         "code": true,
         "text": true,
