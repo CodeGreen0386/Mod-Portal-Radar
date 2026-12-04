@@ -1123,6 +1123,11 @@
     "basic_cannon_turret": {
         "thumbnail": true
     },
+    "batch-request-combinator": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "behrooz-factorissimo-space-age": {
         "graphics": true,
         "text": true,
