@@ -414,6 +414,9 @@
         "code": true,
         "thumbnail": true
     },
+    "RealisticArtilleryShells": {
+        "text": true
+    },
     "RealisticFusionPower-DSHfork": {
         "text": true
     },
