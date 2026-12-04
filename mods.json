@@ -3487,6 +3487,9 @@
         "text": true,
         "thumbnail": false
     },
+    "xmas-factory": {
+        "text": true
+    },
     "yi_engines": {
         "code": true,
         "text": true
