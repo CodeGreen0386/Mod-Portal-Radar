@@ -3089,6 +3089,10 @@
     "simple-calculator": {
         "code": true
     },
+    "simple-pole-lights": {
+        "text": true,
+        "thumbnail": true
+    },
     "sky-freight-taxi": {
         "code": true,
         "text": true,
