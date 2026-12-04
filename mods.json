@@ -2152,6 +2152,10 @@
         "text": true,
         "thumbnail": true
     },
+    "k2-railgun-turret": {
+        "text": true,
+        "thumbnail": true
+    },
     "k2-science-flasks": {
         "code": true,
         "text": true
