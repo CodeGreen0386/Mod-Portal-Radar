@@ -1102,6 +1102,10 @@
         "code": true,
         "thumbnail": true
     },
+    "auto_craft_mineracao": {
+        "text": true,
+        "thumbnail": true
+    },
     "automatic-small-rocket-deliveries": {
         "text": true,
         "thumbnail": true
