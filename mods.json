@@ -939,6 +939,9 @@
         "code": true,
         "text": true
     },
+    "aai-laser-tank-safe-piercing": {
+        "thumbnail": true
+    },
     "aai-loaders-stacking-filtering-bob": {
         "text": true
     },
