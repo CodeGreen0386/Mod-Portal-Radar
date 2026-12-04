@@ -2057,6 +2057,10 @@
     "helmod-fork": {
         "code": true
     },
+    "hertz-free-cliff-explosives": {
+        "text": true,
+        "thumbnail": true
+    },
     "hive-mind": {
         "graphics": true,
         "text": true,
