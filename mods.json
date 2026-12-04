@@ -2496,6 +2496,9 @@
         "text": true,
         "thumbnail": true
     },
+    "no-undergroundpipes-vulcanus-mod": {
+        "thumbnail": true
+    },
     "nomad": {
         "text": true,
         "thumbnail": true
