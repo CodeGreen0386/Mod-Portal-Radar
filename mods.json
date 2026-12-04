@@ -975,6 +975,10 @@
         "text": true,
         "thumbnail": true
     },
+    "advanced-long-inserters": {
+        "code": true,
+        "thumbnail": true
+    },
     "advanced-radar-network": {
         "code": true,
         "graphics": true,
