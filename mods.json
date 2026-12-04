@@ -2953,6 +2953,10 @@
         "text": true,
         "thumbnail": true
     },
+    "se-spaceship-armor": {
+        "code": true,
+        "text": true
+    },
     "se-train-browser": {
         "thumbnail": true
     },
