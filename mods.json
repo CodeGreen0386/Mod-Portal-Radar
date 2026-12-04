@@ -1782,6 +1782,10 @@
         "text": true,
         "thumbnail": true
     },
+    "factory-glow": {
+        "text": true,
+        "thumbnail": true
+    },
     "factory-levels": {
         "thumbnail": true
     },
