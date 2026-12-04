@@ -3145,6 +3145,10 @@
         "text": true,
         "thumbnail": true
     },
+    "split_tank": {
+        "graphics": true,
+        "thumbnail": true
+    },
     "spoilage-combinator": {
         "text": true,
         "thumbnail": true
