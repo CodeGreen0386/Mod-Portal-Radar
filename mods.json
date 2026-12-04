@@ -2571,6 +2571,9 @@
     "ores-avoid-water": {
         "thumbnail": true
     },
+    "orrery": {
+        "code": true
+    },
     "oxygen_survival": {
         "graphics": true,
         "text": true,
