@@ -2413,6 +2413,10 @@
         "text": true,
         "thumbnail": true
     },
+    "no-quality-no-problem": {
+        "code": true,
+        "text": true
+    },
     "no-solid-fuel-vehicles": {
         "thumbnail": true
     },
