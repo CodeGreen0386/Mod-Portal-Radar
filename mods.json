@@ -1451,6 +1451,9 @@
         "text": true,
         "thumbnail": true
     },
+    "control-your-fluid": {
+        "text": true
+    },
     "control-your-rods-fork": {
         "text": true
     },
