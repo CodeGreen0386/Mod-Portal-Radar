@@ -1599,6 +1599,12 @@
         "code": true,
         "thumbnail": true
     },
+    "energy-shield-dome": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "entity-renamer": {
         "code": true
     },
