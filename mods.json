@@ -2146,6 +2146,10 @@
         "text": true,
         "thumbnail": true
     },
+    "k2-flare-stack": {
+        "text": true,
+        "thumbnail": true
+    },
     "k2-planet-mod": {
         "code": true,
         "graphics": true,
