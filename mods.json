@@ -1552,6 +1552,9 @@
     "dynamic-travel-distance": {
         "thumbnail": true
     },
+    "dynamic-underground-pipe-length": {
+        "code": true
+    },
     "early-drones-defence": {
         "text": true,
         "thumbnail": true
