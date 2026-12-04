@@ -1518,6 +1518,9 @@
         "code": true,
         "thumbnail": true
     },
+    "direct-reduction": {
+        "text": true
+    },
     "disco-science-lite": {
         "code": true,
         "graphics": true,
