@@ -2968,6 +2968,10 @@
         "code": true,
         "text": true
     },
+    "rt-light-bot-start": {
+        "graphics": true,
+        "thumbnail": true
+    },
     "rubia-rabbasca-icon": {
         "graphics": true,
         "thumbnail": true
