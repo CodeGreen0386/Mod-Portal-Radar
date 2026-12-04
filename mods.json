@@ -2817,6 +2817,10 @@
         "text": true,
         "thumbnail": true
     },
+    "ratio-combinator": {
+        "code": true,
+        "text": true
+    },
     "razi-more-asteroids": {
         "text": true,
         "thumbnail": true
