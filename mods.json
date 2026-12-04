@@ -2197,6 +2197,11 @@
         "text": true,
         "thumbnail": true
     },
+    "logistic-ledger": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "logistic-network-grids": {
         "text": true,
         "thumbnail": true
