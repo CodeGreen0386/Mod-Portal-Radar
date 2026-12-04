@@ -3458,6 +3458,10 @@
     "trains_hit_mech_armor": {
         "code": true
     },
+    "tugboatcapitans-nutrients-storage": {
+        "code": true,
+        "thumbnail": true
+    },
     "turbo_fluids": {
         "text": true,
         "thumbnail": true
