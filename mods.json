@@ -527,6 +527,11 @@
     "StrategicZoom": {
         "code": true
     },
+    "SuperThruster": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "SupplyDropRefurbished_Continued": {
         "thumbnail": true
     },
