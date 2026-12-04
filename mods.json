@@ -1366,6 +1366,9 @@
         "text": true,
         "thumbnail": true
     },
+    "cargo-cannon": {
+        "text": true
+    },
     "cargo-landing-pad-logistics": {
         "text": true,
         "thumbnail": true
