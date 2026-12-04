@@ -3356,6 +3356,9 @@
         "text": true,
         "thumbnail": true
     },
+    "vehicle-commander": {
+        "text": true
+    },
     "vehicle-loading-dock": {
         "graphics": true,
         "text": true,
