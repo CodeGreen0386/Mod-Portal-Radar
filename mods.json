@@ -2242,6 +2242,11 @@
         "text": true,
         "thumbnail": true
     },
+    "llamatori-k2so-coop-tweaks": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "loaders-modernized-integrations": {
         "thumbnail": true
     },
