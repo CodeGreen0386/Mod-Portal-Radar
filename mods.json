@@ -368,6 +368,9 @@
         "text": true,
         "thumbnail": true
     },
+    "Pennywise_Autonomous_Mall": {
+        "thumbnail": true
+    },
     "PlanetPadTeleporter": {
         "thumbnail": true
     },
