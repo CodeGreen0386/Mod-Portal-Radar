@@ -555,6 +555,9 @@
         "text": true,
         "thumbnail": true
     },
+    "TraditionalChinese": {
+        "thumbnail": true
+    },
     "Train-Dispatcher-BY-Alex": {
         "text": true,
         "thumbnail": true
