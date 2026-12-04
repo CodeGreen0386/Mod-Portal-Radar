@@ -389,6 +389,10 @@
         "text": true,
         "thumbnail": true
     },
+    "Pro-Flashlight": {
+        "text": true,
+        "thumbnail": true
+    },
     "Pythonator": {
         "code": true,
         "graphics": true,
