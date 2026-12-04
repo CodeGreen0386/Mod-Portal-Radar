@@ -2635,6 +2635,9 @@
         "text": true,
         "thumbnail": true
     },
+    "planetary-logistics-cannon": {
+        "code": true
+    },
     "planetary-pipes": {
         "text": true,
         "thumbnail": true
