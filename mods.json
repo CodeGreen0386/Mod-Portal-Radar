@@ -351,6 +351,14 @@
     "Nanobots3": {
         "text": true
     },
+    "OCs_ammo_casting": {
+        "text": true,
+        "thumbnail": true
+    },
+    "OCs_base_assets": {
+        "text": true,
+        "thumbnail": true
+    },
     "OrbitalIonCannon-Battery": {
         "code": true,
         "text": true
@@ -1141,6 +1149,11 @@
     },
     "ballistic-missile-program-fx": {
         "graphics": true
+    },
+    "ballistic-missile-program": {
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
     },
     "basic_cannon_turret": {
         "thumbnail": true
@@ -3114,6 +3127,11 @@
     },
     "se-dynamic-ingot-plate-multiplier": {
         "code": true,
+        "thumbnail": true
+    },
+    "se-ship-repair": {
+        "code": true,
+        "text": true,
         "thumbnail": true
     },
     "se-smart-delivery-cannon": {
