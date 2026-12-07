@@ -3090,6 +3090,9 @@
         "text": true,
         "thumbnail": true
     },
+    "research_data": {
+        "thumbnail": true
+    },
     "resource-balance": {
         "text": true,
         "thumbnail": true
