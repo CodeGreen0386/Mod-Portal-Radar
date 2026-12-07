@@ -1794,6 +1794,9 @@
         "code": true,
         "text": true
     },
+    "factory-audit": {
+        "thumbnail": true
+    },
     "factory-consumption-tracker": {
         "text": true,
         "thumbnail": true
