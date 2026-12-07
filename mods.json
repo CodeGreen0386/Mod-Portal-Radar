@@ -1457,6 +1457,9 @@
     "circuit-network-inspector": {
         "thumbnail": true
     },
+    "circuit-wire-poles-sa": {
+        "thumbnail": true
+    },
     "claude-the-engineer": {
         "code": true,
         "text": true,
