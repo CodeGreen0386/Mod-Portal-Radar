@@ -1139,6 +1139,9 @@
     "back-to-stone-age": {
         "thumbnail": true
     },
+    "ballistic-missile-program-fx": {
+        "graphics": true
+    },
     "basic_cannon_turret": {
         "thumbnail": true
     },
@@ -2508,6 +2511,14 @@
         "text": true
     },
     "nautical_map": {
+        "graphics": true,
+        "thumbnail": true
+    },
+    "nauvis-command-graphics-vehicles": {
+        "graphics": true,
+        "thumbnail": true
+    },
+    "nauvis-command-graphics": {
         "graphics": true,
         "thumbnail": true
     },
