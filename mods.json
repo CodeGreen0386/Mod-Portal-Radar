@@ -3108,6 +3108,10 @@
         "code": true,
         "text": true
     },
+    "roguelike": {
+        "text": true,
+        "thumbnail": true
+    },
     "rt-light-bot-start": {
         "graphics": true,
         "thumbnail": true
