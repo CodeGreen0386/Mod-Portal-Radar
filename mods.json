@@ -1360,6 +1360,9 @@
         "text": true,
         "thumbnail": true
     },
+    "bobs-heat-pipe-radius": {
+        "thumbnail": true
+    },
     "bodyguard-companion-drones": {
         "text": true,
         "thumbnail": true
