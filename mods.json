@@ -2180,6 +2180,10 @@
         "code": true,
         "thumbnail": true
     },
+    "inventory-topper": {
+        "text": true,
+        "thumbnail": true
+    },
     "invisible-enemy-sensor": {
         "graphics": true,
         "thumbnail": true
