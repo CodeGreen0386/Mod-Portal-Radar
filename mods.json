@@ -2460,6 +2460,11 @@
         "text": true,
         "thumbnail": true
     },
+    "mini-shield-projector": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "minigun-turret-HD": {
         "graphics": true
     },
