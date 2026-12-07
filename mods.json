@@ -2133,6 +2133,10 @@
         "text": true,
         "thumbnail": true
     },
+    "helios-plasma-effects": {
+        "code": true,
+        "graphics": true
+    },
     "helmod-fork": {
         "code": true
     },
