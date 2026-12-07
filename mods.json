@@ -2730,6 +2730,10 @@
     "planets-japanese": {
         "text": true
     },
+    "platformer-fork": {
+        "code": true,
+        "text": true
+    },
     "player-queue": {
         "text": true
     },
