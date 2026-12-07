@@ -3142,6 +3142,11 @@
         "code": true,
         "thumbnail": true
     },
+    "se-matter-synthesis": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "se-ship-repair": {
         "code": true,
         "text": true,
