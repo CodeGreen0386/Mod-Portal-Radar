@@ -3147,6 +3147,11 @@
         "text": true,
         "thumbnail": true
     },
+    "se-shipboard-facilities": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "se-smart-delivery-cannon": {
         "text": true,
         "thumbnail": true
