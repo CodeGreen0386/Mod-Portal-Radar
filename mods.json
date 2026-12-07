@@ -2495,6 +2495,10 @@
     "mods-patch": {
         "thumbnail": true
     },
+    "module-swap-advisor": {
+        "code": true,
+        "text": true
+    },
     "molybdenum": {
         "text": true,
         "thumbnail": true
