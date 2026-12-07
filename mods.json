@@ -359,6 +359,9 @@
         "text": true,
         "thumbnail": true
     },
+    "OCs_foundary_expansion": {
+        "text": true
+    },
     "OrbitalIonCannon-Battery": {
         "code": true,
         "text": true
@@ -1500,6 +1503,11 @@
     },
     "cma-graphics": {
         "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "cnsim-bridge": {
+        "code": true,
         "text": true,
         "thumbnail": true
     },
