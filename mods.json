@@ -3282,6 +3282,11 @@
         "text": true,
         "thumbnail": true
     },
+    "space-age-of-exploration": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "space-age-railway-expansion": {
         "graphics": true,
         "text": true
