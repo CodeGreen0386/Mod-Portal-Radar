@@ -2511,6 +2511,13 @@
         "graphics": true,
         "thumbnail": true
     },
+    "nauvis-command": {
+        "audio": true,
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "neodymium": {
         "text": true,
         "thumbnail": true
