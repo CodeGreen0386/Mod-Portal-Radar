@@ -2666,6 +2666,9 @@
     "orrery": {
         "code": true
     },
+    "overweight-rockets": {
+        "thumbnail": true
+    },
     "oxygen_survival": {
         "graphics": true,
         "text": true,
