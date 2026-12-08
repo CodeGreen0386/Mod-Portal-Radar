@@ -3081,6 +3081,11 @@
         "text": true,
         "thumbnail": true
     },
+    "repair-ward": {
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "republic-at-war": {
         "code": true,
         "text": true
