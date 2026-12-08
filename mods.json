@@ -3679,6 +3679,11 @@
         "text": true,
         "thumbnail": true
     },
+    "vtk-geothermal-vents": {
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "vulcanus-noise-pollution": {
         "thumbnail": true
     },
