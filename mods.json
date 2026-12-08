@@ -2284,6 +2284,9 @@
         "text": true,
         "thumbnail": true
     },
+    "kr-air-purifier-helper-updated": {
+        "text": true
+    },
     "krastorio2-vanilla-plates": {
         "graphics": true,
         "thumbnail": true
