@@ -388,6 +388,11 @@
     "Pennywise_Deepworks": {
         "thumbnail": true
     },
+    "Pennywise_Omni_Sorter": {
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "PlanetPadTeleporter": {
         "thumbnail": true
     },
