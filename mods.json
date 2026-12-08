@@ -2871,6 +2871,9 @@
         "text": true,
         "thumbnail": true
     },
+    "pongo-hyper-convoyeurs": {
+        "text": true
+    },
     "portable-fuelled-power": {
         "graphics": true,
         "text": true,
