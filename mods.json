@@ -2173,6 +2173,10 @@
         "text": true,
         "thumbnail": true
     },
+    "hideout": {
+        "text": true,
+        "thumbnail": true
+    },
     "hive-mind": {
         "graphics": true,
         "text": true,
