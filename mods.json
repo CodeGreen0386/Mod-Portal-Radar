@@ -3313,6 +3313,9 @@
         "text": true,
         "thumbnail": true
     },
+    "smart-turret-ammo": {
+        "text": true
+    },
     "soil-autopilot": {
         "code": true,
         "text": true,
