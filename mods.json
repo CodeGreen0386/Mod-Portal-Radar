@@ -2609,6 +2609,9 @@
         "text": true,
         "thumbnail": true
     },
+    "nexus-rebalanced": {
+        "text": true
+    },
     "night-raids": {
         "text": true,
         "thumbnail": true
