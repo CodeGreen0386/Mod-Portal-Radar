@@ -2502,6 +2502,9 @@
         "text": true,
         "thumbnail": true
     },
+    "modern-bulk-rail-loader-pooled": {
+        "text": true
+    },
     "modpack-bandaid-fixes": {
         "text": true
     },
