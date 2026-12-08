@@ -2022,6 +2022,10 @@
     "golden-tiles": {
         "code": true
     },
+    "grand-upgrades-mk": {
+        "text": true,
+        "thumbnail": true
+    },
     "gregtorio-continued": {
         "code": true,
         "graphics": true,
