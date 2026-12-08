@@ -3166,6 +3166,10 @@
         "code": true,
         "thumbnail": true
     },
+    "scoreboard": {
+        "text": true,
+        "thumbnail": true
+    },
     "scrap-on-nauvis": {
         "thumbnail": true
     },
