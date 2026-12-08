@@ -2000,6 +2000,9 @@
         "text": true,
         "thumbnail": true
     },
+    "golden-tiles": {
+        "code": true
+    },
     "gregtorio-continued": {
         "code": true,
         "graphics": true,
