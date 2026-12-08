@@ -1664,6 +1664,9 @@
     "easy-materials-2-1-ready": {
         "thumbnail": true
     },
+    "electric-boiler": {
+        "text": true
+    },
     "electric-locomotives": {
         "code": true,
         "thumbnail": true
