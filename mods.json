@@ -2849,6 +2849,11 @@
         "text": true,
         "thumbnail": true
     },
+    "planetary-construction-logistics": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "planetary-logistics-cannon": {
         "code": true
     },
