@@ -3216,6 +3216,10 @@
     "russian-bobs-angels": {
         "thumbnail": true
     },
+    "salvo-projectile-effects": {
+        "text": true,
+        "thumbnail": true
+    },
     "sanity-check": {
         "text": true,
         "thumbnail": true
