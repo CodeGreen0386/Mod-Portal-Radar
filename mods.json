@@ -2714,6 +2714,9 @@
         "text": true,
         "thumbnail": true
     },
+    "orbital-construction-supply": {
+        "thumbnail": true
+    },
     "ore-feeder": {
         "text": true,
         "thumbnail": true
