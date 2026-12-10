@@ -1727,7 +1727,8 @@
         "thumbnail": true
     },
     "even-distribution-fork": {
-        "text": true
+        "text": true,
+        "thumbnail": true
     },
     "even-distribution-updated": {
         "text": true,
