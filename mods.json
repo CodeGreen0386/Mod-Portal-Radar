@@ -3029,6 +3029,9 @@
         "text": true,
         "thumbnail": true
     },
+    "quick-copy-craft": {
+        "thumbnail": true
+    },
     "quick-turret-priorities": {
         "code": true,
         "text": true
