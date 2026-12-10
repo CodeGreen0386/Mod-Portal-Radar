@@ -1726,6 +1726,9 @@
         "text": true,
         "thumbnail": true
     },
+    "even-distribution-fixed": {
+        "thumbnail": true
+    },
     "even-distribution-fork": {
         "text": true,
         "thumbnail": true
