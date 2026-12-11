@@ -394,6 +394,9 @@
         "text": true,
         "thumbnail": true
     },
+    "PipeVisualizer-2-1-Support": {
+        "code": true
+    },
     "PlanetPadTeleporter": {
         "thumbnail": true
     },
