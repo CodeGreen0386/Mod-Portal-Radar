@@ -1168,6 +1168,9 @@
     "back-to-stone-age": {
         "thumbnail": true
     },
+    "balance-lazy-build": {
+        "thumbnail": true
+    },
     "ballistic-missile-program-fx": {
         "graphics": true
     },
