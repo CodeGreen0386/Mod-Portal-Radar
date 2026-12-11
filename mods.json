@@ -3548,6 +3548,12 @@
     "teleporting_machine": {
         "thumbnail": true
     },
+    "telltale": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "tellurium": {
         "graphics": true,
         "text": true,
