@@ -1054,6 +1054,9 @@
         "graphics": true,
         "thumbnail": true
     },
+    "ai_cn": {
+        "thumbnail": true
+    },
     "ai_combinator": {
         "code": true,
         "text": true,
