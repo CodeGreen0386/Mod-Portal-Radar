@@ -2744,6 +2744,11 @@
         "text": true,
         "thumbnail": true
     },
+    "ore-mover": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "ore-swap": {
         "code": true,
         "text": true,
