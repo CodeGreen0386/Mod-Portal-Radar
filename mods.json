@@ -1434,6 +1434,12 @@
         "code": true,
         "thumbnail": true
     },
+    "bte-stargate": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "bufferminer": {
         "text": true
     },
