@@ -243,6 +243,12 @@
     "GZ-Saurus-Wrecks-QOL": {
         "thumbnail": true
     },
+    "GoldRush": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "Gregtorio": {
         "graphics": true
     },
