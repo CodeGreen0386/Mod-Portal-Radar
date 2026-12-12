@@ -3090,6 +3090,10 @@
         "code": true,
         "text": true
     },
+    "quickstart-profiles": {
+        "text": true,
+        "thumbnail": true
+    },
     "quiet-little-foundry-blue": {
         "thumbnail": true
     },
