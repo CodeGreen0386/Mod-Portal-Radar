@@ -2715,6 +2715,11 @@
     "no-undergroundpipes-vulcanus-mod": {
         "thumbnail": true
     },
+    "nomad-hive": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "nomad": {
         "text": true,
         "thumbnail": true
