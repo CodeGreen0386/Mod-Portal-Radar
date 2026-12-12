@@ -3508,6 +3508,9 @@
         "text": true,
         "thumbnail": true
     },
+    "spoiling_science": {
+        "thumbnail": true
+    },
     "sprint": {
         "text": true,
         "thumbnail": true
