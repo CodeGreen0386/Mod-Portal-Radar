@@ -1574,6 +1574,11 @@
         "text": true,
         "thumbnail": true
     },
+    "companion-drones-luan": {
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "control-your-fluid": {
         "text": true
     },
