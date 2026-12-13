@@ -1937,6 +1937,11 @@
         "text": true,
         "thumbnail": true
     },
+    "factory-stats": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "factory-train": {
         "text": true,
         "thumbnail": true
