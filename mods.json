@@ -1720,6 +1720,11 @@
     "easy-materials-2-1-ready": {
         "thumbnail": true
     },
+    "editor-research-lock": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "electric-boiler": {
         "text": true
     },
