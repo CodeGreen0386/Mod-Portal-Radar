@@ -1043,6 +1043,11 @@
         "text": true,
         "thumbnail": true
     },
+    "aether-architect": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "agentic-companion": {
         "code": true,
         "other": true
