@@ -2280,6 +2280,11 @@
         "text": true,
         "thumbnail": true
     },
+    "infinite-asteroid-collectors": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "inicio_rapido": {
         "code": true,
         "graphics": true,
