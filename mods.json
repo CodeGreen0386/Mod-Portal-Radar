@@ -1421,6 +1421,11 @@
         "text": true,
         "thumbnail": true
     },
+    "blueprint-with-items": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "bobs-heat-pipe-radius": {
         "thumbnail": true
     },
