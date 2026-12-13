@@ -3512,6 +3512,11 @@
         "text": true,
         "thumbnail": true
     },
+    "space-race-rules-checker": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "space-race-toolkit": {
         "thumbnail": true
     },
