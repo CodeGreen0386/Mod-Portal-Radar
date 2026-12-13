@@ -339,9 +339,6 @@
         "graphics": true,
         "thumbnail": false
     },
-    "Miss_Fortune": {
-        "thumbnail": true
-    },
     "Mobile_Factory_Space_Age": {
         "code": true,
         "text": true,
