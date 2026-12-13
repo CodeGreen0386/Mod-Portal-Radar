@@ -3497,6 +3497,11 @@
     "space-platform-robots": {
         "thumbnail": true
     },
+    "space-platform-round-trip-timer": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "space-race-toolkit": {
         "thumbnail": true
     },
