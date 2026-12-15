@@ -3985,6 +3985,10 @@
         "code": true,
         "text": true
     },
+    "zero-shift-crew": {
+        "graphics": true,
+        "thumbnail": true
+    },
     "zero-shift-rail": {
         "graphics": true,
         "thumbnail": true
