@@ -3989,6 +3989,10 @@
         "graphics": true,
         "thumbnail": true
     },
+    "zero-shift-works": {
+        "graphics": true,
+        "thumbnail": true
+    },
     "zz-qol-editor": {
         "thumbnail": true
     },
