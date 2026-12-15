@@ -3997,6 +3997,10 @@
         "graphics": true,
         "thumbnail": true
     },
+    "zero-shift-score": {
+        "audio": true,
+        "thumbnail": true
+    },
     "zero-shift-works": {
         "graphics": true,
         "thumbnail": true
