@@ -3703,6 +3703,11 @@
         "text": true,
         "thumbnail": true
     },
+    "todo-planner": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "too-many-buildables": {
         "code": true,
         "text": true
