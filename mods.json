@@ -2426,6 +2426,10 @@
         "graphics": true,
         "thumbnail": true
     },
+    "item-filter": {
+        "text": true,
+        "thumbnail": true
+    },
     "janitor": {
         "code": true,
         "thumbnail": true
