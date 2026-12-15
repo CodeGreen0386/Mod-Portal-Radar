@@ -1676,13 +1676,46 @@
         "text": true,
         "thumbnail": true
     },
+    "dimensional-engineering-autofill": {
+        "thumbnail": true
+    },
     "dimensional-engineering-battlefield": {
         "thumbnail": true
     },
     "dimensional-engineering-compatibility": {
         "thumbnail": true
     },
+    "dimensional-engineering-core": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-enemies": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-energy": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-equipment": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-infinite-research": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-locale": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-modpack": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-modules": {
+        "thumbnail": true
+    },
     "dimensional-engineering-nuclear": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-quality": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-space-age": {
         "thumbnail": true
     },
     "dimensional-engineering-transport": {
