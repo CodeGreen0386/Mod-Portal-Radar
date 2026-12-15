@@ -466,6 +466,12 @@
         "code": true,
         "thumbnail": true
     },
+    "ReFactory-UI": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "RealisticArtilleryShells": {
         "text": true
     },
