@@ -2357,6 +2357,10 @@
         "graphics": true,
         "thumbnail": true
     },
+    "janitor": {
+        "code": true,
+        "thumbnail": true
+    },
     "jatz-distribution": {
         "code": true,
         "graphics": true,
