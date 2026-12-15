@@ -3985,6 +3985,10 @@
         "code": true,
         "text": true
     },
+    "zero-shift-atlas": {
+        "graphics": true,
+        "thumbnail": true
+    },
     "zero-shift-crew": {
         "graphics": true,
         "thumbnail": true
