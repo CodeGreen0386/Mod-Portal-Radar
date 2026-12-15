@@ -593,6 +593,11 @@
         "text": true,
         "thumbnail": true
     },
+    "Tatra": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "TeleportAnywhere": {
         "text": true,
         "thumbnail": true
