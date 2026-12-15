@@ -3392,6 +3392,12 @@
         "text": true,
         "thumbnail": true
     },
+    "ship-engine-trails": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "ship-hull-skins": {
         "code": true,
         "graphics": true,
