@@ -1676,6 +1676,15 @@
         "text": true,
         "thumbnail": true
     },
+    "dimensional-engineering-battlefield": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-compatibility": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-nuclear": {
+        "thumbnail": true
+    },
     "dimensional-engineering-transport": {
         "thumbnail": true
     },
