@@ -1679,6 +1679,9 @@
     "dimensional-engineering-autofill": {
         "thumbnail": true
     },
+    "dimensional-engineering-automation": {
+        "thumbnail": true
+    },
     "dimensional-engineering-battlefield": {
         "thumbnail": true
     },
@@ -1703,6 +1706,12 @@
     "dimensional-engineering-locale": {
         "thumbnail": true
     },
+    "dimensional-engineering-logistics": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-mining": {
+        "thumbnail": true
+    },
     "dimensional-engineering-modpack": {
         "thumbnail": true
     },
@@ -1715,7 +1724,16 @@
     "dimensional-engineering-quality": {
         "thumbnail": true
     },
+    "dimensional-engineering-resources": {
+        "thumbnail": true
+    },
     "dimensional-engineering-space-age": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-storage": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-trains": {
         "thumbnail": true
     },
     "dimensional-engineering-transport": {
@@ -3687,6 +3705,10 @@
     },
     "starter-construction-bots": {
         "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "steam-power-planner": {
         "text": true,
         "thumbnail": true
     },
