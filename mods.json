@@ -1989,6 +1989,10 @@
     "faster-start": {
         "thumbnail": true
     },
+    "fcc-metrics": {
+        "text": true,
+        "thumbnail": true
+    },
     "fiber-optics": {
         "code": true,
         "graphics": true,
