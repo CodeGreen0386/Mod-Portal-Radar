@@ -3179,6 +3179,9 @@
     "quiet-little-foundry": {
         "thumbnail": true
     },
+    "r-g-everything": {
+        "thumbnail": true
+    },
     "radar-dependent-map-view": {
         "text": true,
         "thumbnail": true
