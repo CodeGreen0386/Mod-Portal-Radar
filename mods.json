@@ -1676,6 +1676,9 @@
         "text": true,
         "thumbnail": true
     },
+    "dimensional-engineering-transport": {
+        "thumbnail": true
+    },
     "dimensional_storage": {
         "thumbnail": true
     },
