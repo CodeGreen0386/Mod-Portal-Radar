@@ -99,6 +99,9 @@
         "text": true,
         "thumbnail": true
     },
+    "Blargh_Mods": {
+        "text": true
+    },
     "BlueprintPrimer": {
         "code": true,
         "text": true,
