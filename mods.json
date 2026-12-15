@@ -1410,6 +1410,9 @@
         "text": true,
         "thumbnail": true
     },
+    "biter-settings": {
+        "thumbnail": true
+    },
     "black-market-2-updated": {
         "code": true,
         "text": true,
