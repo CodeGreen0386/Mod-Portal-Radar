@@ -2071,6 +2071,10 @@
         "text": true,
         "thumbnail": true
     },
+    "get-rotated": {
+        "code": true,
+        "text": true
+    },
     "ghost-filler": {
         "text": true,
         "thumbnail": true
