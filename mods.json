@@ -3131,6 +3131,9 @@
         "text": true,
         "thumbnail": true
     },
+    "quantum-chest": {
+        "text": true
+    },
     "quick-copy-craft": {
         "thumbnail": true
     },
