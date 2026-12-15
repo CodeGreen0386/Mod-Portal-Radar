@@ -2496,6 +2496,11 @@
         "code": true,
         "text": true
     },
+    "macroprocessor": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "magic-science-chest-optimized": {
         "code": true,
         "text": true
