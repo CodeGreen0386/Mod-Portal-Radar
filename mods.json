@@ -2415,6 +2415,10 @@
         "code": true,
         "text": true
     },
+    "interplanetary-train-logistics": {
+        "text": true,
+        "thumbnail": true
+    },
     "interplanetery-trains": {
         "thumbnail": true
     },
