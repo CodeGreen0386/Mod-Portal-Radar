@@ -2730,6 +2730,10 @@
         "text": true,
         "thumbnail": true
     },
+    "mirv-nuclear-strike": {
+        "code": true,
+        "thumbnail": true
+    },
     "mission-tasks-2_1": {
         "text": true,
         "thumbnail": true
