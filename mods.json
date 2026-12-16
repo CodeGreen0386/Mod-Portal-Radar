@@ -2416,6 +2416,8 @@
         "text": true
     },
     "interplanetary-train-logistics": {
+        "code": true,
+        "graphics": true,
         "text": true,
         "thumbnail": true
     },
