@@ -2150,6 +2150,11 @@
     "fulgora-rail-world": {
         "thumbnail": true
     },
+    "galactic-exchange": {
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "gallium": {
         "graphics": true,
         "text": true,
