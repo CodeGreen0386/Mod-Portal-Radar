@@ -2454,6 +2454,10 @@
         "text": true,
         "thumbnail": true
     },
+    "journey-chest": {
+        "code": true,
+        "thumbnail": true
+    },
     "jumping-mines": {
         "code": true,
         "thumbnail": true
