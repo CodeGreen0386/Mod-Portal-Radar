@@ -3053,6 +3053,10 @@
     "planet-quadromire": {
         "code": true
     },
+    "planet-start-selector": {
+        "text": true,
+        "thumbnail": true
+    },
     "planet-tapatrion": {
         "code": true
     },
