@@ -487,6 +487,10 @@
         "text": true,
         "thumbnail": true
     },
+    "RichResources": {
+        "text": true,
+        "thumbnail": true
+    },
     "RiftRail": {
         "text": true,
         "thumbnail": true
