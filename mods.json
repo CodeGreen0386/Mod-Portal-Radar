@@ -2387,6 +2387,9 @@
     "incendiary-arsenal": {
         "thumbnail": true
     },
+    "industrial-logistics": {
+        "thumbnail": true
+    },
     "industrial-worlds": {
         "text": true,
         "thumbnail": true
