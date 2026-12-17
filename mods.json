@@ -1177,6 +1177,10 @@
         "text": true,
         "thumbnail": true
     },
+    "auto-hand": {
+        "text": true,
+        "thumbnail": true
+    },
     "auto-loader-chest": {
         "code": true,
         "graphics": true,
