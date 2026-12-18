@@ -3208,6 +3208,9 @@
     "psy-concentrated-solar": {
         "text": true
     },
+    "pumps-always-pump-21": {
+        "text": true
+    },
     "py-armor-quickstart": {
         "text": true,
         "thumbnail": true
