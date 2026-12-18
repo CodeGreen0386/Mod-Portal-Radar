@@ -2776,6 +2776,9 @@
         "text": true,
         "thumbnail": true
     },
+    "mini-solar-panel-21": {
+        "text": true
+    },
     "minigun-turret-HD-graphics": {
         "graphics": true
     },
