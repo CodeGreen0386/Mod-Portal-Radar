@@ -3307,6 +3307,10 @@
     "quantum-chest": {
         "text": true
     },
+    "quick-bar-swap-ltr-21": {
+        "text": true,
+        "thumbnail": true
+    },
     "quick-copy-craft": {
         "thumbnail": true
     },
