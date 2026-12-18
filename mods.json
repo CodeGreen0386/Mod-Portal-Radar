@@ -1676,6 +1676,9 @@
     "ddr5-ram": {
         "code": true
     },
+    "declutter-crafting-21": {
+        "text": true
+    },
     "deepcore-exile": {
         "code": true,
         "text": true,
