@@ -2949,6 +2949,9 @@
         "text": true,
         "thumbnail": true
     },
+    "no-tungsten-steel-21": {
+        "text": true
+    },
     "no-undergroundpipes-vulcanus-mod": {
         "thumbnail": true
     },
