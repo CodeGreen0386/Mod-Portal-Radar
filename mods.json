@@ -1568,6 +1568,9 @@
     "circuit-network-inspector": {
         "thumbnail": true
     },
+    "circuit-wire-eraser-21": {
+        "text": true
+    },
     "circuit-wire-poles-sa": {
         "thumbnail": true
     },
