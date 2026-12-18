@@ -2988,6 +2988,9 @@
         "text": true,
         "thumbnail": true
     },
+    "noxys-stack-size-multiplier-21": {
+        "text": true
+    },
     "ns-locomotive": {
         "code": true,
         "graphics": true
