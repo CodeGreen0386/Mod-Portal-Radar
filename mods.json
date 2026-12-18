@@ -2548,6 +2548,9 @@
         "text": true,
         "thumbnail": true
     },
+    "landfill-rocket-stack-limit-21": {
+        "text": true
+    },
     "landing-party": {
         "code": true,
         "graphics": true,
