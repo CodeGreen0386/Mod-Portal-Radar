@@ -3430,6 +3430,9 @@
         "text": true,
         "thumbnail": true
     },
+    "refined-concrete-foundry-21": {
+        "text": true
+    },
     "remote-view-favorites": {
         "code": true,
         "text": true,
