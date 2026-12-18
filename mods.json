@@ -2538,6 +2538,9 @@
         "graphics": true,
         "text": true
     },
+    "large-electric-pole-21": {
+        "text": true
+    },
     "laser-fence": {
         "code": true,
         "text": true,
