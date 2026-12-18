@@ -2422,6 +2422,9 @@
         "text": true,
         "thumbnail": true
     },
+    "inks-repair-packs-21": {
+        "text": true
+    },
     "inserter-hover-throughput": {
         "code": true,
         "text": true,
