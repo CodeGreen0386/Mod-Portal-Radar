@@ -3192,6 +3192,9 @@
         "text": true,
         "thumbnail": true
     },
+    "poison-affects-nests-21": {
+        "text": true
+    },
     "pole_range_plus": {
         "text": true,
         "thumbnail": true
