@@ -2185,6 +2185,9 @@
     "fulgora-rail-world": {
         "thumbnail": true
     },
+    "fulgora-with-crude-21": {
+        "text": true
+    },
     "galactic-exchange": {
         "graphics": true,
         "text": true,
