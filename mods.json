@@ -2225,6 +2225,9 @@
         "graphics": true,
         "text": true
     },
+    "grenade-from-explosives-21": {
+        "text": true
+    },
     "gz-bioflux-autofeeder": {
         "thumbnail": true
     },
