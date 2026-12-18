@@ -2457,6 +2457,9 @@
         "graphics": true,
         "thumbnail": true
     },
+    "iondicators-green-21": {
+        "text": true
+    },
     "item-filter": {
         "text": true,
         "thumbnail": true
