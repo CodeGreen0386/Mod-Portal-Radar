@@ -1236,6 +1236,9 @@
         "text": true,
         "thumbnail": true
     },
+    "beacon-quality-21": {
+        "text": true
+    },
     "behrooz-factorissimo-space-age": {
         "graphics": true,
         "text": true,
