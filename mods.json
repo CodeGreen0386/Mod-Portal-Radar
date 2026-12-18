@@ -1124,6 +1124,9 @@
     "always-firing-flamethrower-turret": {
         "code": true
     },
+    "ammonia-to-water-21": {
+        "text": true
+    },
     "angelbob-spaceage-rebalance": {
         "text": true,
         "thumbnail": true
