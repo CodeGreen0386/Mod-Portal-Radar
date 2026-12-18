@@ -2354,6 +2354,9 @@
         "graphics": true,
         "thumbnail": true
     },
+    "hand-craft-engine-units-21": {
+        "text": true
+    },
     "handcraft-shopping-list": {
         "code": true,
         "text": true
