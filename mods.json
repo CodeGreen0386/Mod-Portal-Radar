@@ -3038,6 +3038,9 @@
         "graphics": true,
         "thumbnail": true
     },
+    "petroleum-jelly-21": {
+        "text": true
+    },
     "pharmaceuticals": {
         "code": true,
         "graphics": true,
