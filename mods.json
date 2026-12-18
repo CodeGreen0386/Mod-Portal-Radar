@@ -4009,6 +4009,9 @@
         "text": true,
         "thumbnail": true
     },
+    "unfreezable-combinators-21": {
+        "text": true
+    },
     "unified-chem-plant": {
         "text": true
     },
