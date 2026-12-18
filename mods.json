@@ -4082,6 +4082,9 @@
         "graphics": true,
         "thumbnail": true
     },
+    "voiding-chest-21": {
+        "text": true
+    },
     "volatile-fuels-and-fires": {
         "text": true,
         "thumbnail": true
