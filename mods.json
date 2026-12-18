@@ -3348,6 +3348,9 @@
         "code": true,
         "text": true
     },
+    "quantum-accumulator-21": {
+        "text": true
+    },
     "quantum-catapult": {
         "text": true,
         "thumbnail": true
