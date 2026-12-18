@@ -2557,6 +2557,9 @@
         "graphics": true,
         "thumbnail": true
     },
+    "kustom-wagon-size-21": {
+        "text": true
+    },
     "lamp-slider": {
         "code": true,
         "text": true
