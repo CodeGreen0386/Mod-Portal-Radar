@@ -2908,6 +2908,9 @@
         "text": true,
         "thumbnail": true
     },
+    "no-item-sounds-21": {
+        "text": true
+    },
     "no-power-drains-improved": {
         "code": true,
         "text": true,
