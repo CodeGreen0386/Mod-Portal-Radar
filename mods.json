@@ -1128,6 +1128,9 @@
         "text": true,
         "thumbnail": true
     },
+    "another-explosive-recipe-21": {
+        "text": true
+    },
     "anti-jam-stack-inserter": {
         "code": true,
         "graphics": true,
