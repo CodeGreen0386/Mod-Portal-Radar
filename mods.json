@@ -1024,6 +1024,9 @@
     "acid-weapons": {
         "thumbnail": true
     },
+    "adjustable-inventory-size-21": {
+        "text": true
+    },
     "adjustable-quality": {
         "code": true,
         "text": true,
