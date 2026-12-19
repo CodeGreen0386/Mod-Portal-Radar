@@ -1424,6 +1424,10 @@
         "text": true,
         "thumbnail": true
     },
+    "bin-system-21": {
+        "text": true,
+        "thumbnail": true
+    },
     "biochem": {
         "code": true,
         "graphics": true,
