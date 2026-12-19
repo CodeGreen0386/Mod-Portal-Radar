@@ -2072,7 +2072,8 @@
     },
     "factory-crewmate": {
         "text": true,
-        "thumbnail": true
+        "thumbnail": true,
+        "other": true
     },
     "factory-extensions": {
         "text": true,
