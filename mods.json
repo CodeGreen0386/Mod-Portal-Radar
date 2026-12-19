@@ -1131,6 +1131,9 @@
         "text": true,
         "thumbnail": true
     },
+    "angels-addons-locales-21": {
+        "text": true
+    },
     "another-explosive-recipe-21": {
         "text": true
     },
@@ -1635,6 +1638,9 @@
         "code": true,
         "thumbnail": true
     },
+    "coloured-tool-icons-21": {
+        "text": true
+    },
     "combat-drone-and-projectile-turrets": {
         "code": true,
         "text": true,
@@ -1644,6 +1650,12 @@
         "graphics": true,
         "text": true,
         "thumbnail": true
+    },
+    "concretexture-21": {
+        "text": true
+    },
+    "configurable-beacons-21": {
+        "text": true
     },
     "control-your-fluid": {
         "text": true
@@ -1843,6 +1855,12 @@
     "easy-materials-2-1-ready": {
         "thumbnail": true
     },
+    "easy-roboports-21": {
+        "text": true
+    },
+    "easy-void-21": {
+        "text": true
+    },
     "editor-research-lock": {
         "code": true,
         "text": true,
@@ -1866,6 +1884,9 @@
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "enduring-embers-21": {
+        "text": true
     },
     "enemy-reskins": {
         "code": true,
@@ -1958,6 +1979,9 @@
         "text": true,
         "thumbnail": true
     },
+    "export-researched-technologies-21": {
+        "text": true
+    },
     "extended-underground-pipes": {
         "code": true,
         "thumbnail": true
@@ -2046,6 +2070,10 @@
         "text": true,
         "thumbnail": true
     },
+    "factory-crewmate": {
+        "text": true,
+        "thumbnail": true
+    },
     "factory-extensions": {
         "text": true,
         "thumbnail": true
@@ -2107,6 +2135,9 @@
         "thumbnail": true
     },
     "fast-walk-mod-21": {
+        "text": true
+    },
+    "faster-roboport-charging-updated-21": {
         "text": true
     },
     "faster-rocket-animations": {
@@ -2366,6 +2397,10 @@
         "graphics": true,
         "thumbnail": true
     },
+    "halbgotts-cola-assembler-21": {
+        "text": true,
+        "thumbnail": true
+    },
     "hand-craft-engine-units-21": {
         "text": true
     },
@@ -2399,6 +2434,9 @@
     "hertz-free-cliff-explosives": {
         "text": true,
         "thumbnail": true
+    },
+    "hide-resource-tool-21": {
+        "text": true
     },
     "hideout": {
         "text": true,
@@ -2606,6 +2644,9 @@
         "text": true,
         "thumbnail": true
     },
+    "laser-turret-2-21": {
+        "text": true
+    },
     "lawlzer-enemy-overhaul": {
         "text": true
     },
@@ -2620,6 +2661,9 @@
     "leave-ecliptic": {
         "text": true,
         "thumbnail": true
+    },
+    "legendary-everything-21": {
+        "text": true
     },
     "line-loss": {
         "code": true,
@@ -2677,6 +2721,15 @@
         "code": true,
         "thumbnail": true
     },
+    "lyra-landfill-on-lava-21": {
+        "text": true
+    },
+    "lyra-loaders-can-stack-21": {
+        "text": true
+    },
+    "lyra-rail-support-on-lava-21": {
+        "text": true
+    },
     "machine-logistics-distributor": {
         "thumbnail": true
     },
@@ -2719,6 +2772,9 @@
     "mech-armor-expanded": {
         "text": true,
         "thumbnail": true
+    },
+    "mech-armor-start-21": {
+        "text": true
     },
     "mechanicist-factorio": {
         "code": true,
@@ -2782,6 +2838,9 @@
         "graphics": true,
         "text": true,
         "thumbnail": true
+    },
+    "mineable-cliffs-space-age-21": {
+        "text": true
     },
     "mineore": {
         "code": true,
@@ -2896,6 +2955,9 @@
     "mythic-quality-reborn": {
         "text": true
     },
+    "name-lists-21": {
+        "text": true
+    },
     "nautical_map": {
         "graphics": true,
         "thumbnail": true
@@ -2982,11 +3044,17 @@
         "text": true,
         "thumbnail": true
     },
+    "non-spoiling-science-21": {
+        "text": true
+    },
     "not-alone": {
         "code": true,
         "graphics": true,
         "text": true,
         "thumbnail": true
+    },
+    "noxys-extra-settings-info-21": {
+        "text": true
     },
     "noxys-stack-size-multiplier-21": {
         "text": true
@@ -3234,6 +3302,9 @@
         "graphics": true,
         "text": true,
         "thumbnail": true
+    },
+    "pollution-recolour-21": {
+        "text": true
     },
     "pongo-hyper-convoyeurs": {
         "text": true
@@ -3496,6 +3567,9 @@
     "recursos-masivos-una-vez": {
         "thumbnail": true
     },
+    "recycling-factoriopedia-21": {
+        "text": true
+    },
     "redox-flow-battery-base": {
         "text": true,
         "thumbnail": true
@@ -3596,6 +3670,9 @@
     "schmuels-bot-start": {
         "code": true,
         "thumbnail": true
+    },
+    "science-pack-glow-reborn-21": {
+        "text": true
     },
     "scoreboard": {
         "text": true,
@@ -3893,6 +3970,9 @@
         "text": true,
         "thumbnail": true
     },
+    "substation-upgrade-21": {
+        "text": true
+    },
     "subterrania": {
         "text": true
     },
@@ -3903,6 +3983,9 @@
     "supply-challenge-plus-plus": {
         "text": true,
         "thumbnail": true
+    },
+    "survival-gear-21": {
+        "text": true
     },
     "tanvec-ai-cn": {
         "text": true
@@ -3992,6 +4075,9 @@
     },
     "too-many-buildables": {
         "code": true,
+        "text": true
+    },
+    "tosts-train-chests-21": {
         "text": true
     },
     "toxic-wasteland": {
@@ -4142,6 +4228,9 @@
         "thumbnail": true
     },
     "very-fluffy": {
+        "text": true
+    },
+    "very-small-chests-21": {
         "text": true
     },
     "vesta_k2so_ammonia_fix": {
