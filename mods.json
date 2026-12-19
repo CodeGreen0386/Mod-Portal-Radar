@@ -90,6 +90,9 @@
         "code": true,
         "text": true
     },
+    "Bin-system": {
+        "thumbnail": true
+    },
     "BioTech_Reborn": {
         "code": true,
         "text": true
