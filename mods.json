@@ -1,4 +1,7 @@
 {
+    "3D-Factorio": {
+        "thumbnail": true
+    },
     "ABS-CosmoDroneGPTComp": {
         "graphics": true,
         "thumbnail": true
@@ -87,6 +90,9 @@
         "code": true,
         "text": true
     },
+    "Bin-system": {
+        "thumbnail": true
+    },
     "BioTech_Reborn": {
         "code": true,
         "text": true
@@ -95,6 +101,9 @@
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "Blargh_Mods": {
+        "text": true
     },
     "BlueprintPrimer": {
         "code": true,
@@ -126,6 +135,9 @@
     },
     "Compatibility-Mod-5D-and-bobswarfare": {
         "thumbnail": true
+    },
+    "Construction_Drones_Forked": {
+        "code": true
     },
     "Core-BY-Alex": {
         "text": true,
@@ -240,6 +252,12 @@
     "GZ-Saurus-Wrecks-QOL": {
         "thumbnail": true
     },
+    "GoldRush": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "Gregtorio": {
         "graphics": true
     },
@@ -348,6 +366,17 @@
     "Nanobots3": {
         "text": true
     },
+    "OCs_ammo_casting": {
+        "text": true,
+        "thumbnail": true
+    },
+    "OCs_base_assets": {
+        "text": true,
+        "thumbnail": true
+    },
+    "OCs_foundary_expansion": {
+        "text": true
+    },
     "OrbitalIonCannon-Battery": {
         "code": true,
         "text": true
@@ -364,6 +393,28 @@
     "PI-house-made-music": {
         "text": true,
         "thumbnail": true
+    },
+    "Pennywise_Ascendant_Modules": {
+        "text": true,
+        "thumbnail": true
+    },
+    "Pennywise_Autonomous_Mall": {
+        "thumbnail": true
+    },
+    "Pennywise_Deep_Storage": {
+        "graphics": true,
+        "thumbnail": true
+    },
+    "Pennywise_Deepworks": {
+        "thumbnail": true
+    },
+    "Pennywise_Omni_Sorter": {
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "PipeVisualizer-2-1-Support": {
+        "code": true
     },
     "PlanetPadTeleporter": {
         "thumbnail": true
@@ -383,6 +434,10 @@
         "thumbnail": true
     },
     "Powered_Concrete": {
+        "text": true,
+        "thumbnail": true
+    },
+    "Pro-Flashlight": {
         "text": true,
         "thumbnail": true
     },
@@ -414,6 +469,15 @@
         "code": true,
         "thumbnail": true
     },
+    "ReFactory-UI": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "RealisticArtilleryShells": {
+        "text": true
+    },
     "RealisticFusionPower-DSHfork": {
         "text": true
     },
@@ -426,12 +490,20 @@
         "text": true,
         "thumbnail": true
     },
+    "RichResources": {
+        "text": true,
+        "thumbnail": true
+    },
     "RiftRail": {
         "text": true,
         "thumbnail": true
     },
     "Robocharger_Extreme": {
         "thumbnail": true
+    },
+    "Rustara": {
+        "code": true,
+        "graphics": true
     },
     "Sceatorio-Natural-Spawns": {
         "code": true,
@@ -454,6 +526,10 @@
         "code": true,
         "text": true
     },
+    "Shipage": {
+        "code": true,
+        "text": true
+    },
     "ShoterBeltPlanner": {
         "code": true,
         "text": true,
@@ -465,6 +541,10 @@
     },
     "Sortify": {
         "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "Space-Age-Railway-Expansion-Rail-Layer": {
         "text": true,
         "thumbnail": true
     },
@@ -510,6 +590,11 @@
     "StrategicZoom": {
         "code": true
     },
+    "SuperThruster": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "SupplyDropRefurbished_Continued": {
         "thumbnail": true
     },
@@ -517,6 +602,11 @@
         "thumbnail": true
     },
     "Sweepbot": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "Tatra": {
         "code": true,
         "text": true,
         "thumbnail": true
@@ -539,6 +629,9 @@
     },
     "Timed-Evolution-BY-Alex": {
         "text": true,
+        "thumbnail": true
+    },
+    "TraditionalChinese": {
         "thumbnail": true
     },
     "Train-Dispatcher-BY-Alex": {
@@ -592,6 +685,9 @@
         "thumbnail": true
     },
     "ViidisElectricOffshorePump_Reborn": {
+        "text": true
+    },
+    "VoidProcessing-Updated": {
         "text": true
     },
     "Warp-Drive-Machine": {
@@ -922,7 +1018,19 @@
         "code": true,
         "text": true
     },
+    "aai-laser-tank-safe-piercing": {
+        "thumbnail": true
+    },
     "aai-loaders-stacking-filtering-bob": {
+        "text": true
+    },
+    "absorbent-tiles-21": {
+        "text": true
+    },
+    "acid-weapons": {
+        "thumbnail": true
+    },
+    "adjustable-inventory-size-21": {
         "text": true
     },
     "adjustable-quality": {
@@ -952,9 +1060,21 @@
         "text": true,
         "thumbnail": true
     },
+    "advanced-long-inserters": {
+        "code": true,
+        "thumbnail": true
+    },
     "advanced-radar-network": {
         "code": true,
         "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "advanced-robots-21": {
+        "text": true
+    },
+    "aether-architect": {
+        "code": true,
         "text": true,
         "thumbnail": true
     },
@@ -974,12 +1094,20 @@
     "ai-coworker": {
         "thumbnail": true
     },
+    "ai-engineer-nayfall": {
+        "text": true,
+        "thumbnail": true,
+        "other": true
+    },
     "ai-engineer": {
         "code": true,
         "thumbnail": true
     },
     "ai-smart-logistics": {
         "graphics": true,
+        "thumbnail": true
+    },
+    "ai_cn": {
         "thumbnail": true
     },
     "ai_combinator": {
@@ -1001,15 +1129,30 @@
         "text": true,
         "thumbnail": true
     },
+    "allowed-modules-21": {
+        "text": true
+    },
     "alternative-pentapod-egg-recipe": {
         "thumbnail": true
+    },
+    "althalin-tib-centrifuge-21": {
+        "text": true
     },
     "always-firing-flamethrower-turret": {
         "code": true
     },
+    "ammonia-to-water-21": {
+        "text": true
+    },
     "angelbob-spaceage-rebalance": {
         "text": true,
         "thumbnail": true
+    },
+    "angels-addons-locales-21": {
+        "text": true
+    },
+    "another-explosive-recipe-21": {
+        "text": true
     },
     "anti-jam-stack-inserter": {
         "code": true,
@@ -1046,6 +1189,16 @@
         "text": true,
         "thumbnail": true
     },
+    "area-lamps": {
+        "text": true,
+        "thumbnail": true
+    },
+    "armored-train-21": {
+        "text": true
+    },
+    "arrowplates-21": {
+        "text": true
+    },
     "atan-ash-fork": {
         "code": true
     },
@@ -1066,6 +1219,10 @@
         "text": true,
         "thumbnail": true
     },
+    "auto-hand": {
+        "text": true,
+        "thumbnail": true
+    },
     "auto-loader-chest": {
         "code": true,
         "graphics": true,
@@ -1079,6 +1236,10 @@
         "code": true,
         "thumbnail": true
     },
+    "auto_craft_mineracao": {
+        "text": true,
+        "thumbnail": true
+    },
     "automatic-small-rocket-deliveries": {
         "text": true,
         "thumbnail": true
@@ -1089,13 +1250,35 @@
     "back-to-stone-age": {
         "thumbnail": true
     },
+    "balance-lazy-build": {
+        "thumbnail": true
+    },
+    "ballistic-missile-program-fx": {
+        "graphics": true
+    },
+    "ballistic-missile-program": {
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "basic_cannon_turret": {
         "thumbnail": true
+    },
+    "batch-request-combinator": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "beacon-quality-21": {
+        "text": true
     },
     "behrooz-factorissimo-space-age": {
         "graphics": true,
         "text": true,
         "thumbnail": true
+    },
+    "belt-casting-21": {
+        "text": true
     },
     "belt-draw": {
         "thumbnail": true
@@ -1103,6 +1286,9 @@
     "belt-quality-speed": {
         "text": true,
         "thumbnail": true
+    },
+    "belt-tracer-21": {
+        "text": true
     },
     "berbcorp-agricultural-power-planner": {
         "text": true,
@@ -1245,6 +1431,9 @@
     "better-belt-balancer": {
         "code": true
     },
+    "better-holmium-yield-21": {
+        "text": true
+    },
     "better-pumpjacks": {
         "text": true,
         "thumbnail": true
@@ -1255,6 +1444,9 @@
     "beyond-the-galaxy": {
         "code": true
     },
+    "big-electric-pole-range-21": {
+        "text": true
+    },
     "big-miner": {
         "text": true,
         "thumbnail": true
@@ -1262,9 +1454,16 @@
     "big-pink-eraser": {
         "thumbnail": true
     },
+    "big-pumpjack-21": {
+        "text": true
+    },
     "big-storage-tank-hd": {
         "code": true,
         "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "bin-system-21": {
         "text": true,
         "thumbnail": true
     },
@@ -1283,10 +1482,16 @@
         "text": true,
         "thumbnail": true
     },
+    "biter-settings": {
+        "thumbnail": true
+    },
     "black-market-2-updated": {
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "blacklist-to-blocklist-21": {
+        "text": true
     },
     "blueprint-deconstruction-markers": {
         "text": true,
@@ -1306,6 +1511,14 @@
     },
     "blueprint-upgrade-cleanup": {
         "text": true,
+        "thumbnail": true
+    },
+    "blueprint-with-items": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "bobs-heat-pipe-radius": {
         "thumbnail": true
     },
     "bodyguard-companion-drones": {
@@ -1332,7 +1545,30 @@
         "text": true,
         "thumbnail": true
     },
+    "brick-furnaces-21": {
+        "text": true
+    },
+    "brick-rails-21": {
+        "text": true
+    },
+    "broken-belts": {
+        "code": true,
+        "thumbnail": true
+    },
+    "bte-stargate": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "bufferminer": {
+        "text": true
+    },
+    "build-helper": {
+        "code": true,
+        "text": true
+    },
+    "builder-bot-start-21": {
         "text": true
     },
     "bulk-materials": {
@@ -1363,6 +1599,9 @@
         "text": true,
         "thumbnail": true
     },
+    "cargo-cannon": {
+        "text": true
+    },
     "cargo-landing-pad-logistics": {
         "text": true,
         "thumbnail": true
@@ -1380,15 +1619,29 @@
         "graphics": true,
         "thumbnail": true
     },
+    "cd-solar-calc": {
+        "code": true,
+        "text": true
+    },
+    "chain-planner": {
+        "text": true,
+        "thumbnail": true
+    },
     "character-control": {
         "code": true,
         "graphics": true,
         "text": true,
         "thumbnail": true
     },
+    "cheap-rails-and-concrete-21": {
+        "text": true
+    },
     "chemical-complex": {
         "code": true,
         "thumbnail": true
+    },
+    "chronological-platform-order-21": {
+        "text": true
     },
     "circuit-box": {
         "code": true,
@@ -1396,6 +1649,12 @@
         "thumbnail": true
     },
     "circuit-network-inspector": {
+        "thumbnail": true
+    },
+    "circuit-wire-eraser-21": {
+        "text": true
+    },
+    "circuit-wire-poles-sa": {
         "thumbnail": true
     },
     "claude-the-engineer": {
@@ -1419,6 +1678,11 @@
         "text": true,
         "thumbnail": true
     },
+    "cnsim-bridge": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "coal-oil-2-1-ready": {
         "text": true,
         "thumbnail": true
@@ -1436,10 +1700,36 @@
         "code": true,
         "thumbnail": true
     },
+    "coloured-tool-icons-21": {
+        "text": true
+    },
     "combat-drone-and-projectile-turrets": {
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "combatrocketrysciencetweak-21": {
+        "text": true
+    },
+    "compact-roboports-21": {
+        "text": true
+    },
+    "companion-drones-luan": {
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "concretexture-21": {
+        "text": true
+    },
+    "configurable-beacons-21": {
+        "text": true
+    },
+    "construction-train-werl-21": {
+        "text": true
+    },
+    "control-your-fluid": {
+        "text": true
     },
     "control-your-rods-fork": {
         "text": true
@@ -1484,6 +1774,18 @@
     "ddr5-ram": {
         "code": true
     },
+    "dead-demolisher-landing-21": {
+        "text": true
+    },
+    "debloat-better-electromagnetic-plant-21": {
+        "text": true
+    },
+    "declutter-crafting-21": {
+        "text": true
+    },
+    "deep-underground-belt-2-21": {
+        "text": true
+    },
     "deepcore-exile": {
         "code": true,
         "text": true,
@@ -1493,20 +1795,105 @@
         "text": true,
         "thumbnail": true
     },
+    "depths-of-nauvis-21": {
+        "text": true
+    },
+    "diesel-locomotive-continued-21": {
+        "text": true
+    },
+    "diesel-locomotive-ic125-21": {
+        "text": true
+    },
     "diggy": {
         "text": true,
+        "thumbnail": true
+    },
+    "dimension-warp": {
         "thumbnail": true
     },
     "dimensional-bag": {
         "text": true,
         "thumbnail": true
     },
+    "dimensional-engineering-autofill": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-automation": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-battlefield": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-compatibility": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-core": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-enemies": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-energy": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-equipment": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-infinite-research": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-locale": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-logistics": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-mining": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-modpack": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-modules": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-nuclear": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-quality": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-resources": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-space-age": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-storage": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-trains": {
+        "thumbnail": true
+    },
+    "dimensional-engineering-transport": {
+        "thumbnail": true
+    },
     "dimensional_storage": {
+        "thumbnail": true
+    },
+    "dimentional_plant": {
+        "text": true,
         "thumbnail": true
     },
     "diode-combinator-redux": {
         "code": true,
         "thumbnail": true
+    },
+    "direct-reduction": {
+        "text": true
+    },
+    "dirt-path-21": {
+        "text": true
     },
     "disco-science-lite": {
         "code": true,
@@ -1514,12 +1901,18 @@
         "text": true,
         "thumbnail": true
     },
+    "distribution-request-planner-21": {
+        "text": true
+    },
     "divisor_tres_vias": {
         "graphics": true,
         "text": true,
         "thumbnail": true
     },
     "drill-planner": {
+        "text": true
+    },
+    "drox-regenerative-walls-21": {
         "text": true
     },
     "dustline": {
@@ -1532,6 +1925,12 @@
     },
     "dynamic-travel-distance": {
         "thumbnail": true
+    },
+    "dynamic-underground-pipe-length": {
+        "code": true
+    },
+    "early-bulk-inserter-for-py-21": {
+        "text": true
     },
     "early-drones-defence": {
         "text": true,
@@ -1557,12 +1956,35 @@
     "easy-materials-2-1-ready": {
         "thumbnail": true
     },
+    "easy-roboports-21": {
+        "text": true
+    },
+    "easy-void-21": {
+        "text": true
+    },
+    "editor-research-lock": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "electric-aai-loaders-21": {
+        "text": true
+    },
+    "electric-boiler": {
+        "text": true
+    },
     "electric-locomotives": {
         "code": true,
         "thumbnail": true
     },
+    "electric-train": {
+        "text": true
+    },
     "electromagnetic-plant-boost": {
         "code": true,
+        "text": true
+    },
+    "elevated-steel-pipes-fork-21": {
         "text": true
     },
     "endless-resources-refilled": {
@@ -1570,8 +1992,17 @@
         "text": true,
         "thumbnail": true
     },
+    "enduring-embers-21": {
+        "text": true
+    },
     "enemy-reskins": {
         "code": true,
+        "thumbnail": true
+    },
+    "energy-shield-dome": {
+        "code": true,
+        "graphics": true,
+        "text": true,
         "thumbnail": true
     },
     "entity-renamer": {
@@ -1586,8 +2017,23 @@
     "even-better-deconstruction-planner": {
         "text": true
     },
+    "even-distribution-21": {
+        "text": true,
+        "thumbnail": true
+    },
+    "even-distribution-21fix": {
+        "text": true,
+        "thumbnail": true
+    },
+    "even-distribution-fix": {
+        "thumbnail": true
+    },
+    "even-distribution-fixed": {
+        "thumbnail": true
+    },
     "even-distribution-fork": {
-        "text": true
+        "text": true,
+        "thumbnail": true
     },
     "even-distribution-updated": {
         "text": true,
@@ -1622,6 +2068,10 @@
         "text": true,
         "thumbnail": true
     },
+    "exotic-space-industries-remembrance-graphics-6": {
+        "text": true,
+        "thumbnail": true
+    },
     "exotic-space-industries-remembrance-soundtrack-1": {
         "text": true,
         "thumbnail": true
@@ -1636,6 +2086,12 @@
         "text": true,
         "thumbnail": true
     },
+    "exponential-science-pack-quality-21": {
+        "text": true
+    },
+    "export-researched-technologies-21": {
+        "text": true
+    },
     "extended-underground-pipes": {
         "code": true,
         "thumbnail": true
@@ -1645,6 +2101,10 @@
     },
     "extremely-fluffy": {
         "text": true
+    },
+    "fabriklicht": {
+        "text": true,
+        "thumbnail": true
     },
     "facc-redux": {
         "code": true,
@@ -1669,6 +2129,9 @@
         "text": true,
         "thumbnail": true
     },
+    "factorio-gpt-autopilot": {
+        "other": true
+    },
     "factorio-light-space-age": {
         "text": true,
         "thumbnail": true
@@ -1683,12 +2146,19 @@
         "thumbnail": true,
         "other": true
     },
+    "factorio-reach-21": {
+        "text": true
+    },
     "factorio-research-queue-for-space_age": {
         "thumbnail": true
     },
     "factorio-serf": {
         "code": true,
         "other": true
+    },
+    "factorio-transport-tycoon": {
+        "graphics": true,
+        "thumbnail": true
     },
     "factorio_llm_use": {
         "code": true,
@@ -1710,7 +2180,23 @@
         "code": true,
         "text": true
     },
+    "factory-audit": {
+        "thumbnail": true
+    },
+    "factory-consumption-tracker": {
+        "text": true,
+        "thumbnail": true
+    },
+    "factory-crewmate": {
+        "text": true,
+        "thumbnail": true,
+        "other": true
+    },
     "factory-extensions": {
+        "text": true,
+        "thumbnail": true
+    },
+    "factory-glow": {
         "text": true,
         "thumbnail": true
     },
@@ -1731,6 +2217,11 @@
         "text": true
     },
     "factory-snapshot-exporter": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "factory-stats": {
         "code": true,
         "text": true,
         "thumbnail": true
@@ -1761,8 +2252,21 @@
     "fast-start-2": {
         "thumbnail": true
     },
+    "fast-walk-mod-21": {
+        "text": true
+    },
+    "faster-roboport-charging-updated-21": {
+        "text": true
+    },
     "faster-rocket-animations": {
         "text": true
+    },
+    "faster-start": {
+        "thumbnail": true
+    },
+    "fcc-metrics": {
+        "text": true,
+        "thumbnail": true
     },
     "fiber-optics": {
         "code": true,
@@ -1784,8 +2288,20 @@
         "code": true,
         "text": true
     },
+    "fishing-dock-21": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "fishteroids-21": {
+        "text": true
+    },
     "fixed-24x28-resource-patches": {
         "thumbnail": true
+    },
+    "fixingrecipes-21": {
+        "text": true
     },
     "flip-thruster-fluid": {
         "thumbnail": true
@@ -1805,7 +2321,17 @@
         "text": true,
         "thumbnail": true
     },
+    "fluid-trains-continued-21": {
+        "text": true
+    },
+    "fluid-wagon-alignment-helper-21": {
+        "text": true
+    },
     "forgeworks-dimensional-industry": {
+        "text": true,
+        "thumbnail": true
+    },
+    "forgeworks-orbital-industry": {
         "text": true,
         "thumbnail": true
     },
@@ -1818,6 +2344,9 @@
         "text": true,
         "thumbnail": true
     },
+    "freezer-forked-21": {
+        "text": true
+    },
     "freight-stations-rats-fork": {
         "code": true,
         "text": true
@@ -1829,18 +2358,39 @@
     "fulgora-rail-world": {
         "thumbnail": true
     },
+    "fulgora-with-crude-21": {
+        "text": true
+    },
+    "galactic-exchange": {
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "gallium": {
         "graphics": true,
         "text": true,
         "thumbnail": true
     },
+    "get-rotated": {
+        "code": true,
+        "text": true
+    },
+    "ghost-configuration-21": {
+        "text": true
+    },
     "ghost-filler": {
         "text": true,
         "thumbnail": true
     },
+    "ghost-inserters-21": {
+        "text": true
+    },
     "ghost-timer": {
         "text": true,
         "thumbnail": true
+    },
+    "ghost-warnings-21": {
+        "text": true
     },
     "gizmod-overhaul": {
         "thumbnail": true
@@ -1850,6 +2400,9 @@
         "text": true,
         "thumbnail": true
     },
+    "gleba-decoratives-invisible-21": {
+        "text": true
+    },
     "gleba-hostile-evolution": {
         "text": true,
         "thumbnail": true
@@ -1857,18 +2410,47 @@
     "gleba-myco-power": {
         "thumbnail": true
     },
+    "gleba-trees-grow-faster-21": {
+        "text": true
+    },
     "global-machine-chaining": {
         "code": true,
         "text": true,
         "thumbnail": true
     },
+    "global-multiplier-21": {
+        "text": true
+    },
     "global-storage": {
         "text": true,
         "thumbnail": true
     },
+    "glutenfree-core-fragment-processing-21": {
+        "text": true
+    },
+    "glutenfree-se-addon-power-pole-subtile-snapper-21": {
+        "text": true
+    },
+    "golden-tiles": {
+        "code": true
+    },
+    "grand-upgrades-mk": {
+        "text": true,
+        "thumbnail": true
+    },
+    "great-modules-by-4man-21": {
+        "text": true
+    },
     "gregtorio-continued": {
         "code": true,
         "graphics": true,
+        "text": true
+    },
+    "greifarm": {
+        "text": true,
+        "thumbnail": true
+    },
+    "grenade-from-explosives-21": {
         "text": true
     },
     "gz-bioflux-autofeeder": {
@@ -1982,8 +2564,21 @@
         "graphics": true,
         "thumbnail": true
     },
+    "halbgotts-cola-assembler-21": {
+        "text": true,
+        "thumbnail": true
+    },
+    "halbgotts-cola-assembler": {
+        "thumbnail": true
+    },
+    "hand-craft-engine-units-21": {
+        "text": true
+    },
     "handcraft-shopping-list": {
         "code": true,
+        "text": true
+    },
+    "hard-boiled-gleba-21": {
         "text": true
     },
     "hattorio": {
@@ -2002,8 +2597,26 @@
         "text": true,
         "thumbnail": true
     },
+    "helios-plasma-effects": {
+        "code": true,
+        "graphics": true
+    },
     "helmod-fork": {
         "code": true
+    },
+    "hertz-free-cliff-explosives": {
+        "text": true,
+        "thumbnail": true
+    },
+    "hide-resource-tool-21": {
+        "text": true
+    },
+    "hideout": {
+        "text": true,
+        "thumbnail": true
+    },
+    "highlight-rail-signals-21": {
+        "text": true
     },
     "hive-mind": {
         "graphics": true,
@@ -2038,15 +2651,35 @@
     "incendiary-arsenal": {
         "thumbnail": true
     },
+    "industrial-logistics": {
+        "thumbnail": true
+    },
     "industrial-worlds": {
         "text": true,
         "thumbnail": true
+    },
+    "infinite-asteroid-collectors": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "infinite-train-braking-21": {
+        "text": true
+    },
+    "infinite-train-research-21": {
+        "text": true
+    },
+    "infinite-turret-research-21": {
+        "text": true
     },
     "inicio_rapido": {
         "code": true,
         "graphics": true,
         "text": true,
         "thumbnail": true
+    },
+    "inks-repair-packs-21": {
+        "text": true
     },
     "inserter-hover-throughput": {
         "code": true,
@@ -2061,6 +2694,12 @@
         "code": true,
         "text": true
     },
+    "interplanetary-train-logistics": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "interplanetery-trains": {
         "thumbnail": true
     },
@@ -2072,14 +2711,43 @@
         "code": true,
         "thumbnail": true
     },
+    "inventory-topper": {
+        "text": true,
+        "thumbnail": true
+    },
     "invisible-enemy-sensor": {
         "graphics": true,
         "thumbnail": true
+    },
+    "iondicators-green-21": {
+        "text": true
+    },
+    "iron-stick-from-start-21": {
+        "text": true
+    },
+    "item-filter": {
+        "text": true,
+        "thumbnail": true
+    },
+    "janitor": {
+        "code": true,
+        "thumbnail": true
+    },
+    "janus-reshifted-21": {
+        "text": true
     },
     "jatz-distribution": {
         "code": true,
         "graphics": true,
         "text": true,
+        "thumbnail": true
+    },
+    "journey-chest": {
+        "code": true,
+        "thumbnail": true
+    },
+    "jumping-mines": {
+        "code": true,
         "thumbnail": true
     },
     "just-one-last-task": {
@@ -2090,9 +2758,17 @@
         "text": true,
         "thumbnail": true
     },
+    "k2-flare-stack": {
+        "text": true,
+        "thumbnail": true
+    },
     "k2-planet-mod": {
         "code": true,
         "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "k2-railgun-turret": {
         "text": true,
         "thumbnail": true
     },
@@ -2100,8 +2776,17 @@
         "code": true,
         "text": true
     },
+    "k2-spaced-out-tier4-modules-support-21": {
+        "text": true
+    },
     "k2-standalone-balance": {
         "code": true,
+        "thumbnail": true
+    },
+    "k2so-turret-range": {
+        "thumbnail": true
+    },
+    "k2so-voidcraft": {
         "thumbnail": true
     },
     "k2so_big_roboports": {
@@ -2112,9 +2797,18 @@
         "text": true,
         "thumbnail": true
     },
+    "kr-air-purifier-helper-updated": {
+        "text": true
+    },
     "krastorio2-vanilla-plates": {
         "graphics": true,
         "thumbnail": true
+    },
+    "kustom-wagon-size-21": {
+        "text": true
+    },
+    "lab-spoilage-remover-21": {
+        "text": true
     },
     "lamp-slider": {
         "code": true,
@@ -2128,10 +2822,27 @@
         "text": true,
         "thumbnail": true
     },
+    "landfill-rocket-stack-limit-21": {
+        "text": true
+    },
+    "landing-party": {
+        "code": true,
+        "graphics": true,
+        "text": true
+    },
+    "large-electric-pole-21": {
+        "text": true
+    },
+    "large-lamp-21": {
+        "text": true
+    },
     "laser-fence": {
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "laser-turret-2-21": {
+        "text": true
     },
     "lawlzer-enemy-overhaul": {
         "text": true
@@ -2148,12 +2859,33 @@
         "text": true,
         "thumbnail": true
     },
+    "legendary-everything-21": {
+        "text": true
+    },
     "line-loss": {
         "code": true,
         "text": true
     },
+    "linox-foundry-fix-21": {
+        "text": true
+    },
+    "linox": {
+        "graphics": true
+    },
+    "lithium-casting-21": {
+        "text": true
+    },
     "living-blueprints": {
         "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "llamatori-k2so-coop-tweaks": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "loader-120": {
         "text": true,
         "thumbnail": true
     },
@@ -2167,7 +2899,19 @@
         "text": true,
         "thumbnail": true
     },
+    "loginetchannels-21": {
+        "text": true
+    },
+    "logistic-craft-status": {
+        "text": true,
+        "thumbnail": true
+    },
     "logistic-formulas": {
+        "text": true,
+        "thumbnail": true
+    },
+    "logistic-ledger": {
+        "code": true,
         "text": true,
         "thumbnail": true
     },
@@ -2191,11 +2935,34 @@
         "code": true,
         "thumbnail": true
     },
+    "luckys-incinerator-21": {
+        "text": true
+    },
+    "lyra-landfill-on-lava-21": {
+        "text": true
+    },
+    "lyra-loaders-can-stack-21": {
+        "text": true
+    },
+    "lyra-rail-support-on-lava-21": {
+        "text": true
+    },
     "machine-logistics-distributor": {
         "thumbnail": true
     },
     "machine-swapper": {
         "code": true,
+        "text": true
+    },
+    "machines-wait-for-modules-21": {
+        "text": true
+    },
+    "macroprocessor": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "maft-thrusters-21": {
         "text": true
     },
     "magic-science-chest-optimized": {
@@ -2205,6 +2972,9 @@
     "magnesium": {
         "text": true,
         "thumbnail": true
+    },
+    "manual-chest-sort-21": {
+        "text": true
     },
     "maraxsis-quality-balance": {
         "thumbnail": true
@@ -2229,10 +2999,19 @@
         "text": true,
         "thumbnail": true
     },
+    "mech-armor-start-21": {
+        "text": true
+    },
     "mechanicist-factorio": {
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "merging-chests-aai-reskin-21": {
+        "text": true
+    },
+    "metallic-asteroid-yield-21": {
+        "text": true
     },
     "milestone-saver": {
         "text": true,
@@ -2292,10 +3071,31 @@
         "text": true,
         "thumbnail": true
     },
+    "mineable-cliffs-space-age-21": {
+        "text": true
+    },
+    "mineable-holmium-21": {
+        "text": true
+    },
     "mineore": {
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "mini-pumpjack": {
+        "text": true,
+        "thumbnail": true
+    },
+    "mini-shield-projector": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "mini-solar-panel-21": {
+        "text": true
+    },
+    "minigun-turret-HD-graphics": {
+        "graphics": true
     },
     "minigun-turret-HD": {
         "graphics": true
@@ -2313,6 +3113,10 @@
         "text": true,
         "thumbnail": true
     },
+    "mirv-nuclear-strike": {
+        "code": true,
+        "thumbnail": true
+    },
     "mission-tasks-2_1": {
         "text": true,
         "thumbnail": true
@@ -2321,11 +3125,24 @@
         "text": true,
         "thumbnail": true
     },
+    "modern-bulk-rail-loader-pooled": {
+        "text": true
+    },
+    "modlist-ui": {
+        "text": true
+    },
     "modpack-bandaid-fixes": {
         "text": true
     },
     "mods-patch": {
         "thumbnail": true
+    },
+    "modular-turret-repeatables-21": {
+        "text": true
+    },
+    "module-swap-advisor": {
+        "code": true,
+        "text": true
     },
     "molybdenum": {
         "text": true,
@@ -2348,6 +3165,9 @@
         "text": true,
         "thumbnail": true
     },
+    "moshine-space-trains-21": {
+        "text": true
+    },
     "mts-dimension-warp": {
         "code": true,
         "text": true,
@@ -2362,24 +3182,56 @@
         "text": true,
         "thumbnail": true
     },
+    "multiplayer-team": {
+        "text": true,
+        "thumbnail": true
+    },
     "multisignal-combinator": {
         "thumbnail": true
     },
+    "mystic-technology": {
+        "text": true,
+        "thumbnail": true
+    },
     "mythic-quality-reborn": {
+        "text": true
+    },
+    "name-lists-21": {
         "text": true
     },
     "nautical_map": {
         "graphics": true,
         "thumbnail": true
     },
+    "nauvis-command-graphics-vehicles": {
+        "graphics": true,
+        "thumbnail": true
+    },
+    "nauvis-command-graphics": {
+        "graphics": true,
+        "thumbnail": true
+    },
+    "nauvis-command": {
+        "audio": true,
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "neodymium": {
         "text": true,
         "thumbnail": true
+    },
+    "nerf-steam-storage-21": {
+        "text": true
     },
     "nexus-bosses": {
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "nexus-rebalanced": {
+        "text": true
     },
     "night-raids": {
         "text": true,
@@ -2398,10 +3250,20 @@
         "text": true,
         "thumbnail": true
     },
+    "no-freshness-except-bacteria-21": {
+        "text": true
+    },
+    "no-item-sounds-21": {
+        "text": true
+    },
     "no-power-drains-improved": {
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "no-quality-no-problem": {
+        "code": true,
+        "text": true
     },
     "no-solid-fuel-vehicles": {
         "thumbnail": true
@@ -2414,9 +3276,23 @@
         "text": true,
         "thumbnail": true
     },
+    "no-tungsten-steel-21": {
+        "text": true
+    },
+    "no-undergroundpipes-vulcanus-mod": {
+        "thumbnail": true
+    },
+    "nomad-hive": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "nomad": {
         "text": true,
         "thumbnail": true
+    },
+    "non-spoiling-science-21": {
+        "text": true
     },
     "not-alone": {
         "code": true,
@@ -2424,9 +3300,21 @@
         "text": true,
         "thumbnail": true
     },
+    "noxys-extra-settings-info-21": {
+        "text": true
+    },
+    "noxys-stack-size-multiplier-21": {
+        "text": true
+    },
+    "noxys-waterfill-21": {
+        "text": true
+    },
     "ns-locomotive": {
         "code": true,
         "graphics": true
+    },
+    "nuclear-fuel-21": {
+        "text": true
     },
     "nuclear-program": {
         "code": true,
@@ -2435,12 +3323,21 @@
     "nulla-cerys-radiation-fix": {
         "thumbnail": true
     },
+    "nutrients-productivity": {
+        "thumbnail": true
+    },
     "oarc-classic-server-tools": {
         "thumbnail": true
     },
     "objective-chests": {
         "text": true,
         "thumbnail": true
+    },
+    "oil-refinery-2-21": {
+        "text": true
+    },
+    "omnia-21": {
+        "text": true
     },
     "omniab-space-age-compat": {
         "thumbnail": true
@@ -2454,11 +3351,22 @@
         "text": true,
         "thumbnail": true
     },
+    "open-planet-tech-21": {
+        "text": true
+    },
+    "orbital-construction-supply": {
+        "thumbnail": true
+    },
     "ore-feeder": {
         "text": true,
         "thumbnail": true
     },
     "ore-master": {
+        "text": true,
+        "thumbnail": true
+    },
+    "ore-mover": {
+        "code": true,
         "text": true,
         "thumbnail": true
     },
@@ -2468,6 +3376,12 @@
         "thumbnail": true
     },
     "ores-avoid-water": {
+        "thumbnail": true
+    },
+    "orrery": {
+        "code": true
+    },
+    "overweight-rockets": {
         "thumbnail": true
     },
     "oxygen_survival": {
@@ -2490,6 +3404,9 @@
         "text": true,
         "thumbnail": true
     },
+    "perfect-nightvision-21": {
+        "text": true
+    },
     "personal-autocraft": {
         "text": true,
         "thumbnail": true
@@ -2505,10 +3422,16 @@
         "graphics": true,
         "thumbnail": true
     },
+    "petroleum-jelly-21": {
+        "text": true
+    },
     "pharmaceuticals": {
         "code": true,
         "graphics": true,
         "text": true,
+        "thumbnail": true
+    },
+    "phoenix": {
         "thumbnail": true
     },
     "phosphorus": {
@@ -2550,6 +3473,9 @@
     "planet-ithurice": {
         "code": true
     },
+    "planet-krios": {
+        "text": true
+    },
     "planet-mickora": {
         "code": true
     },
@@ -2562,6 +3488,13 @@
     },
     "planet-quadromire": {
         "code": true
+    },
+    "planet-request-group-21": {
+        "text": true
+    },
+    "planet-start-selector": {
+        "text": true,
+        "thumbnail": true
     },
     "planet-tapatrion": {
         "code": true
@@ -2584,6 +3517,14 @@
         "text": true,
         "thumbnail": true
     },
+    "planetary-construction-logistics": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "planetary-logistics-cannon": {
+        "code": true
+    },
     "planetary-pipes": {
         "text": true,
         "thumbnail": true
@@ -2591,8 +3532,19 @@
     "planets-japanese": {
         "text": true
     },
+    "plastic-as-fuel-21": {
+        "text": true
+    },
+    "platformer-fork": {
+        "code": true,
+        "text": true
+    },
     "player-queue": {
         "text": true
+    },
+    "plutonium-filtering-21": {
+        "text": true,
+        "thumbnail": true
     },
     "pneumatic-transport-pipes": {
         "code": true,
@@ -2607,6 +3559,9 @@
         "text": true,
         "thumbnail": true
     },
+    "poison-affects-nests-21": {
+        "text": true
+    },
     "pole_range_plus": {
         "text": true,
         "thumbnail": true
@@ -2616,6 +3571,15 @@
         "graphics": true,
         "text": true,
         "thumbnail": true
+    },
+    "pollution-recolour-21": {
+        "text": true
+    },
+    "pollution-tool-21": {
+        "text": true
+    },
+    "pongo-hyper-convoyeurs": {
+        "text": true
     },
     "portable-fuelled-power": {
         "graphics": true,
@@ -2642,6 +3606,10 @@
         "text": true,
         "thumbnail": true
     },
+    "production-32": {
+        "text": true,
+        "thumbnail": true
+    },
     "production-flow": {
         "code": true,
         "text": true
@@ -2653,10 +3621,16 @@
     "production-ratio": {
         "thumbnail": true
     },
+    "productivity-technology-limit-21": {
+        "text": true
+    },
     "productivity-through-science": {
         "thumbnail": true
     },
     "psy-concentrated-solar": {
+        "text": true
+    },
+    "pumps-always-pump-21": {
         "text": true
     },
     "py-armor-quickstart": {
@@ -2676,11 +3650,23 @@
         "text": true,
         "thumbnail": true
     },
+    "py-tile-yield-boost-21": {
+        "text": true
+    },
     "pyColdChainLogistics": {
         "text": true
     },
     "py_ai_speed_module": {
         "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "pyfuelmixer-21": {
+        "text": true
+    },
+    "pylights": {
+        "code": true,
+        "graphics": true,
         "text": true,
         "thumbnail": true
     },
@@ -2724,13 +3710,33 @@
         "code": true,
         "text": true
     },
+    "quality-wagons-21": {
+        "text": true
+    },
+    "quantum-accumulator-21": {
+        "text": true
+    },
     "quantum-catapult": {
         "text": true,
+        "thumbnail": true
+    },
+    "quantum-chest": {
+        "text": true
+    },
+    "quick-bar-swap-ltr-21": {
+        "text": true,
+        "thumbnail": true
+    },
+    "quick-copy-craft": {
         "thumbnail": true
     },
     "quick-turret-priorities": {
         "code": true,
         "text": true
+    },
+    "quickstart-profiles": {
+        "text": true,
+        "thumbnail": true
     },
     "quiet-little-foundry-blue": {
         "thumbnail": true
@@ -2751,6 +3757,9 @@
         "thumbnail": true
     },
     "quiet-little-foundry": {
+        "thumbnail": true
+    },
+    "r-g-everything": {
         "thumbnail": true
     },
     "radar-dependent-map-view": {
@@ -2789,6 +3798,10 @@
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "ratio-combinator": {
+        "code": true,
+        "text": true
     },
     "razi-more-asteroids": {
         "text": true,
@@ -2833,12 +3846,32 @@
         "text": true,
         "thumbnail": true
     },
+    "realistic-seed-stacks-21": {
+        "text": true
+    },
+    "recursos-masivos-una-vez": {
+        "thumbnail": true
+    },
+    "recycling-factoriopedia-21": {
+        "text": true
+    },
     "redox-flow-battery-base": {
         "text": true,
         "thumbnail": true
     },
+    "refined-concrete-foundry-21": {
+        "text": true
+    },
     "remote-view-favorites": {
         "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "repair-turret-2-rebalance-21": {
+        "text": true
+    },
+    "repair-ward": {
+        "graphics": true,
         "text": true,
         "thumbnail": true
     },
@@ -2864,6 +3897,9 @@
         "text": true,
         "thumbnail": true
     },
+    "research_data": {
+        "thumbnail": true
+    },
     "resource-balance": {
         "text": true,
         "thumbnail": true
@@ -2871,9 +3907,15 @@
     "resource-editor-tool": {
         "thumbnail": true
     },
+    "resource-manager-21": {
+        "text": true
+    },
     "resource-outpost-planner": {
         "text": true,
         "thumbnail": true
+    },
+    "resource-planner": {
+        "text": true
     },
     "resources-anywhere-plus": {
         "thumbnail": true
@@ -2881,13 +3923,34 @@
     "roboport-ghost-links": {
         "thumbnail": true
     },
+    "roboports-only-required-for-charging-21": {
+        "text": true
+    },
     "robot-battery-swap": {
         "code": true,
         "text": true
     },
+    "robot-charging-controller": {
+        "graphics": true,
+        "thumbnail": true
+    },
     "robotworld-continued-realk": {
         "code": true,
         "text": true
+    },
+    "roguelike": {
+        "text": true,
+        "thumbnail": true
+    },
+    "rotatablefloorlamps-21": {
+        "text": true
+    },
+    "rs-print-combinator-21": {
+        "text": true
+    },
+    "rt-light-bot-start": {
+        "graphics": true,
+        "thumbnail": true
     },
     "rubia-rabbasca-icon": {
         "graphics": true,
@@ -2900,12 +3963,29 @@
     "russian-bobs-angels": {
         "thumbnail": true
     },
+    "salted-fish-21": {
+        "text": true
+    },
+    "salvo-projectile-effects": {
+        "text": true,
+        "thumbnail": true
+    },
+    "sand-seas-of-arig-21": {
+        "text": true
+    },
     "sanity-check": {
         "text": true,
         "thumbnail": true
     },
     "schmuels-bot-start": {
         "code": true,
+        "thumbnail": true
+    },
+    "science-pack-glow-reborn-21": {
+        "text": true
+    },
+    "scoreboard": {
+        "text": true,
         "thumbnail": true
     },
     "scrap-on-nauvis": {
@@ -2919,9 +3999,31 @@
         "code": true,
         "thumbnail": true
     },
+    "se-legacy-cargo-landing-pad-21": {
+        "text": true
+    },
+    "se-matter-synthesis": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "se-ship-repair": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "se-shipboard-facilities": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "se-smart-delivery-cannon": {
         "text": true,
         "thumbnail": true
+    },
+    "se-spaceship-armor": {
+        "code": true,
+        "text": true
     },
     "se-train-browser": {
         "thumbnail": true
@@ -2932,6 +4034,10 @@
     },
     "seablock-2-fixed": {
         "text": true
+    },
+    "second-shift": {
+        "thumbnail": true,
+        "other": true
     },
     "self-expanding-blueprints": {
         "code": true,
@@ -2949,11 +4055,20 @@
         "text": true,
         "thumbnail": true
     },
+    "ship-engine-trails": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "ship-hull-skins": {
         "code": true,
         "graphics": true,
         "text": true,
         "thumbnail": true
+    },
+    "ship-tabs-21": {
+        "text": true
     },
     "shixi-chinese": {
         "thumbnail": true
@@ -2961,6 +4076,9 @@
     "shm-orbital-logistics": {
         "code": true,
         "text": true
+    },
+    "shores-of-caledus": {
+        "code": true
     },
     "shortcut-trash": {
         "thumbnail": true
@@ -2979,6 +4097,19 @@
     },
     "simple-calculator": {
         "code": true
+    },
+    "simple-clock-21": {
+        "text": true
+    },
+    "simple-fish-smoking-21": {
+        "text": true
+    },
+    "simple-pole-lights": {
+        "text": true,
+        "thumbnail": true
+    },
+    "simple-saplings-2-21": {
+        "text": true
     },
     "sky-freight-taxi": {
         "code": true,
@@ -3003,10 +4134,21 @@
         "text": true,
         "thumbnail": true
     },
+    "smart-turret-ammo": {
+        "text": true
+    },
     "soil-autopilot": {
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "soil-on-nauvis-21": {
+        "text": true
+    },
+    "sola_mod_ai_companion": {
+        "text": true,
+        "thumbnail": true,
+        "other": true
     },
     "solar-appliances-reborn": {
         "text": true,
@@ -3036,12 +4178,20 @@
         "text": true,
         "thumbnail": true
     },
+    "space-age-of-exploration": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "space-age-railway-expansion": {
         "graphics": true,
         "text": true
     },
     "space-exploration-spaceproductivity-2-1": {
         "code": true
+    },
+    "space-lut-21": {
+        "text": true
     },
     "space-platform-blueprint-helper": {
         "thumbnail": true
@@ -3051,8 +4201,27 @@
         "text": true,
         "thumbnail": true
     },
+    "space-platform-graveyard-21": {
+        "text": true
+    },
     "space-platform-robots": {
         "thumbnail": true
+    },
+    "space-platform-round-trip-timer": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "space-race-rules-checker": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "space-race-toolkit": {
+        "thumbnail": true
+    },
+    "space-ship-notifications-21": {
+        "text": true
     },
     "space-station-start": {
         "text": true,
@@ -3067,6 +4236,13 @@
         "graphics": true,
         "thumbnail": true
     },
+    "space-together": {
+        "text": true,
+        "thumbnail": true
+    },
+    "space-trains-battery-scale-21": {
+        "text": true
+    },
     "space_teleport_v2": {
         "thumbnail": true
     },
@@ -3080,8 +4256,18 @@
         "text": true,
         "thumbnail": true
     },
+    "split_tank": {
+        "graphics": true,
+        "thumbnail": true
+    },
     "spoilage-combinator": {
         "text": true,
+        "thumbnail": true
+    },
+    "spoiled-trenches-of-fulgora-21": {
+        "text": true
+    },
+    "spoiling_science": {
         "thumbnail": true
     },
     "sprint": {
@@ -3112,16 +4298,40 @@
         "text": true,
         "thumbnail": true
     },
+    "stats-bar-ultimate": {
+        "text": true,
+        "thumbnail": true
+    },
+    "steam-locomotive-continued-21": {
+        "text": true
+    },
+    "steam-power-planner": {
+        "text": true,
+        "thumbnail": true
+    },
     "stock-quality-requests": {
         "text": true
     },
     "stock-quality-upgrader": {
         "text": true
     },
+    "stone-from-oxide-21": {
+        "text": true
+    },
+    "stone-melting-21": {
+        "text": true
+    },
+    "stuck-train-detector-21": {
+        "text": true,
+        "thumbnail": true
+    },
     "stun-drones": {
         "graphics": true,
         "text": true,
         "thumbnail": true
+    },
+    "substation-upgrade-21": {
+        "text": true
     },
     "subterrania": {
         "text": true
@@ -3130,12 +4340,22 @@
         "code": true,
         "text": true
     },
+    "superconductor-recycling-21": {
+        "text": true
+    },
     "supply-challenge-plus-plus": {
         "text": true,
         "thumbnail": true
     },
-    "tanvec-ai-cn": {
+    "survival-gear-21": {
         "text": true
+    },
+    "talandars-cargo-ships-tweaks-21": {
+        "text": true
+    },
+    "tanvec-ai-cn": {
+        "text": true,
+        "thumbnail": true
     },
     "taxitrain": {
         "thumbnail": true
@@ -3158,6 +4378,12 @@
         "text": true
     },
     "teleporting_machine": {
+        "thumbnail": true
+    },
+    "telltale": {
+        "code": true,
+        "graphics": true,
+        "text": true,
         "thumbnail": true
     },
     "tellurium": {
@@ -3209,8 +4435,16 @@
         "text": true,
         "thumbnail": true
     },
+    "todo-planner": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "too-many-buildables": {
         "code": true,
+        "text": true
+    },
+    "tosts-train-chests-21": {
         "text": true
     },
     "toxic-wasteland": {
@@ -3265,6 +4499,9 @@
     "train-shortage-builder-link": {
         "thumbnail": true
     },
+    "train-speed-limits-21": {
+        "text": true
+    },
     "train-station-history": {
         "text": true,
         "thumbnail": true
@@ -3276,6 +4513,9 @@
         "code": true,
         "thumbnail": true
     },
+    "train-trashtalk-21": {
+        "text": true
+    },
     "trainConstructionSiteFork": {
         "code": true,
         "text": true
@@ -3286,6 +4526,16 @@
     "trains_hit_mech_armor": {
         "code": true
     },
+    "trash-chest-21": {
+        "text": true
+    },
+    "tree-regrow-21": {
+        "text": true
+    },
+    "tugboatcapitans-nutrients-storage": {
+        "code": true,
+        "thumbnail": true
+    },
     "turbo_fluids": {
         "text": true,
         "thumbnail": true
@@ -3294,9 +4544,15 @@
         "text": true,
         "thumbnail": true
     },
+    "turret-library-21": {
+        "text": true
+    },
     "tweaked-computers": {
         "code": true,
         "text": true
+    },
+    "unblock": {
+        "thumbnail": true
     },
     "underground-heat-pipe-reborn": {
         "text": true
@@ -3306,7 +4562,13 @@
         "text": true,
         "thumbnail": true
     },
+    "unfreezable-combinators-21": {
+        "text": true
+    },
     "unified-chem-plant": {
+        "text": true
+    },
+    "unlimited-resources-global-21": {
         "text": true
     },
     "upcycler-planner": {
@@ -3324,6 +4586,9 @@
         "text": true,
         "thumbnail": true
     },
+    "vanilla-science-packs-21": {
+        "text": true
+    },
     "vanilla-space-map-connections": {
         "code": true,
         "thumbnail": true
@@ -3336,6 +4601,9 @@
         "text": true,
         "thumbnail": true
     },
+    "vehicle-commander": {
+        "text": true
+    },
     "vehicle-loading-dock": {
         "graphics": true,
         "text": true,
@@ -3344,9 +4612,15 @@
     "very-fluffy": {
         "text": true
     },
+    "very-small-chests-21": {
+        "text": true
+    },
     "vesta_k2so_ammonia_fix": {
         "text": true,
         "thumbnail": true
+    },
+    "vfaugmentium-21": {
+        "text": true
     },
     "viktor-glorious-evolution-en": {
         "code": true
@@ -3358,7 +4632,15 @@
         "graphics": true,
         "thumbnail": true
     },
+    "voiding-chest-21": {
+        "text": true
+    },
     "volatile-fuels-and-fires": {
+        "text": true,
+        "thumbnail": true
+    },
+    "vtk-geothermal-vents": {
+        "graphics": true,
         "text": true,
         "thumbnail": true
     },
@@ -3395,6 +4677,9 @@
         "text": true,
         "thumbnail": true
     },
+    "wdm-floor-tooltips": {
+        "thumbnail": true
+    },
     "weapons-and-equipment-expanded": {
         "graphics": true,
         "thumbnail": true
@@ -3409,6 +4694,9 @@
     },
     "weplay_se_kr": {
         "thumbnail": true
+    },
+    "wetlandfill-21": {
+        "text": true
     },
     "where-dat-is": {
         "text": true,
@@ -3426,6 +4714,9 @@
         "text": true,
         "thumbnail": true
     },
+    "wood-stack-to-1k-21": {
+        "text": true
+    },
     "worldscape-combat": {
         "text": true,
         "thumbnail": true
@@ -3439,6 +4730,12 @@
         "text": true,
         "thumbnail": false
     },
+    "xmas-factory": {
+        "text": true
+    },
+    "yi-tech-tree-extravanilla-21": {
+        "text": true
+    },
     "yi_engines": {
         "code": true,
         "text": true
@@ -3448,6 +4745,9 @@
     },
     "yi_railway": {
         "code": true,
+        "text": true
+    },
+    "yummy-wood-21": {
         "text": true
     },
     "yuoki-quinityn": {
@@ -3466,6 +4766,36 @@
     },
     "z_yira_yuokirails": {
         "code": true,
+        "text": true
+    },
+    "zero-shift-atlas": {
+        "graphics": true,
+        "thumbnail": true
+    },
+    "zero-shift-crew": {
+        "graphics": true,
+        "thumbnail": true
+    },
+    "zero-shift-rail": {
+        "graphics": true,
+        "thumbnail": true
+    },
+    "zero-shift-score": {
+        "audio": true,
+        "thumbnail": true
+    },
+    "zero-shift-works": {
+        "graphics": true,
+        "thumbnail": true
+    },
+    "zero-shift": {
+        "audio": true,
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "zfuel-group-21": {
         "text": true
     },
     "zz-qol-editor": {
