@@ -3696,6 +3696,9 @@
     "resource-editor-tool": {
         "thumbnail": true
     },
+    "resource-manager-21": {
+        "text": true
+    },
     "resource-outpost-planner": {
         "text": true,
         "thumbnail": true
