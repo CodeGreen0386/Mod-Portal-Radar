@@ -2519,6 +2519,9 @@
         "text": true,
         "thumbnail": true
     },
+    "gas-furnace-21": {
+        "text": true
+    },
     "get-rotated": {
         "code": true,
         "text": true
