@@ -2917,6 +2917,9 @@
         "text": true,
         "thumbnail": true
     },
+    "metallic-asteroid-yield-21": {
+        "text": true
+    },
     "milestone-saver": {
         "text": true,
         "thumbnail": true
