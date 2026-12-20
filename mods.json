@@ -2940,6 +2940,9 @@
         "graphics": true,
         "text": true
     },
+    "lane-balancers-for-se-deep-space-21": {
+        "text": true
+    },
     "large-electric-pole-21": {
         "text": true
     },
@@ -3044,6 +3047,9 @@
     "ltn-space-exploration": {
         "code": true,
         "thumbnail": true
+    },
+    "ltn-thought-bubble-21": {
+        "text": true
     },
     "ltn-train-info": {
         "code": true,
