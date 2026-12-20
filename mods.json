@@ -3120,6 +3120,9 @@
         "text": true,
         "thumbnail": true
     },
+    "nerf-steam-storage-21": {
+        "text": true
+    },
     "nexus-bosses": {
         "code": true,
         "text": true,
