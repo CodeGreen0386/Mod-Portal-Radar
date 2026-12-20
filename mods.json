@@ -2004,6 +2004,10 @@
     "extremely-fluffy": {
         "text": true
     },
+    "fabriklicht": {
+        "text": true,
+        "thumbnail": true
+    },
     "facc-redux": {
         "code": true,
         "text": true,
