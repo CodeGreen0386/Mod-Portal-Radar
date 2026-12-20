@@ -2680,6 +2680,9 @@
         "code": true,
         "text": true
     },
+    "linox": {
+        "graphics": true
+    },
     "lithium-casting-21": {
         "text": true
     },
