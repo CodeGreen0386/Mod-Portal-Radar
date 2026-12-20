@@ -1265,6 +1265,9 @@
         "text": true,
         "thumbnail": true
     },
+    "belt-casting-21": {
+        "text": true
+    },
     "belt-draw": {
         "thumbnail": true
     },
