@@ -1199,6 +1199,9 @@
     "arrowplates-21": {
         "text": true
     },
+    "assembling-machine-4-21": {
+        "text": true
+    },
     "atan-ash-fork": {
         "code": true
     },
@@ -1493,6 +1496,9 @@
     "blacklist-to-blocklist-21": {
         "text": true
     },
+    "blimp-21": {
+        "text": true
+    },
     "blueprint-deconstruction-markers": {
         "text": true,
         "thumbnail": true
@@ -1757,6 +1763,9 @@
         "code": true,
         "graphics": true
     },
+    "custom-auog-generator-priority-21": {
+        "text": true
+    },
     "custom-recipe-loader": {
         "code": true,
         "thumbnail": true
@@ -1923,6 +1932,9 @@
         "text": true,
         "thumbnail": true
     },
+    "dynamic-train-stop-naming-21": {
+        "text": true
+    },
     "dynamic-travel-distance": {
         "thumbnail": true
     },
@@ -2047,6 +2059,10 @@
     },
     "everything-explodes": {
         "code": true
+    },
+    "evolution-based-on-research-sa-21": {
+        "text": true,
+        "thumbnail": true
     },
     "exotic-space-industries-remembrance-graphics-1": {
         "text": true,
@@ -2208,6 +2224,9 @@
         "text": true,
         "thumbnail": true
     },
+    "factory-organizer-21": {
+        "text": true
+    },
     "factory-planning-room": {
         "text": true,
         "thumbnail": true
@@ -2252,6 +2271,10 @@
     "fast-start-2": {
         "thumbnail": true
     },
+    "fast-travel-21": {
+        "text": true,
+        "thumbnail": true
+    },
     "fast-walk-mod-21": {
         "text": true
     },
@@ -2286,6 +2309,9 @@
     },
     "first-of-his-name": {
         "code": true,
+        "text": true
+    },
+    "first-one-is-free-21": {
         "text": true
     },
     "fishing-dock-21": {
@@ -2762,6 +2788,9 @@
         "text": true,
         "thumbnail": true
     },
+    "k2-mech-21": {
+        "text": true
+    },
     "k2-planet-mod": {
         "code": true,
         "graphics": true,
@@ -3168,6 +3197,9 @@
     "moshine-space-trains-21": {
         "text": true
     },
+    "mouseoverconstructioninstant-21": {
+        "text": true
+    },
     "mts-dimension-warp": {
         "code": true,
         "text": true,
@@ -3414,6 +3446,9 @@
     "personal-launcher-equipment": {
         "thumbnail": true
     },
+    "personal-logistic-plates-21": {
+        "text": true
+    },
     "personal-repair-network": {
         "text": true,
         "thumbnail": true
@@ -3626,6 +3661,9 @@
     },
     "productivity-through-science": {
         "thumbnail": true
+    },
+    "progressive-locomotives-21": {
+        "text": true
     },
     "psy-concentrated-solar": {
         "text": true
@@ -4274,6 +4312,9 @@
         "text": true,
         "thumbnail": true
     },
+    "sspp-logistics-train-21": {
+        "text": true
+    },
     "st-pollution-on-kill": {
         "text": true,
         "thumbnail": true
@@ -4549,6 +4590,9 @@
     },
     "tweaked-computers": {
         "code": true,
+        "text": true
+    },
+    "uint32-rocket-21": {
         "text": true
     },
     "unblock": {
