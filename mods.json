@@ -4107,6 +4107,10 @@
     "stone-melting-21": {
         "text": true
     },
+    "stuck-train-detector-21": {
+        "text": true,
+        "thumbnail": true
+    },
     "stun-drones": {
         "graphics": true,
         "text": true,
