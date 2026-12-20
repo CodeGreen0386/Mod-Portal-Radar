@@ -3846,6 +3846,9 @@
         "text": true,
         "thumbnail": true
     },
+    "power-charger-21": {
+        "text": true
+    },
     "power-grid-comb-optimizer": {
         "text": true,
         "thumbnail": true
