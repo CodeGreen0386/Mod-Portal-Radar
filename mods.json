@@ -2609,6 +2609,9 @@
     "k2so-turret-range": {
         "thumbnail": true
     },
+    "k2so-voidcraft": {
+        "thumbnail": true
+    },
     "k2so_big_roboports": {
         "text": true,
         "thumbnail": true
@@ -3835,6 +3838,11 @@
     },
     "soil-on-nauvis-21": {
         "text": true
+    },
+    "sola_mod_ai_companion": {
+        "text": true,
+        "thumbnail": true,
+        "other": true
     },
     "solar-appliances-reborn": {
         "text": true,
