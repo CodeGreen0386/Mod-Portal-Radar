@@ -3994,6 +3994,10 @@
         "text": true,
         "thumbnail": true
     },
+    "stats-bar-ultimate": {
+        "text": true,
+        "thumbnail": true
+    },
     "steam-power-planner": {
         "text": true,
         "thumbnail": true
