@@ -4105,6 +4105,9 @@
         "graphics": true,
         "thumbnail": true
     },
+    "robot-recall-v2-21": {
+        "text": true
+    },
     "robotworld-continued-realk": {
         "code": true,
         "text": true
