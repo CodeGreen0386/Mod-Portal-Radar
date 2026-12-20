@@ -2808,6 +2808,9 @@
         "text": true,
         "thumbnail": true
     },
+    "interstellar-travel-21": {
+        "text": true
+    },
     "inventory-sensor-improved": {
         "code": true,
         "thumbnail": true
