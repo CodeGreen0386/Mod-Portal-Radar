@@ -3983,6 +3983,9 @@
         "text": true,
         "thumbnail": true
     },
+    "quality-plant-life": {
+        "text": true
+    },
     "quality-platform-upgrades": {
         "text": true,
         "thumbnail": true
