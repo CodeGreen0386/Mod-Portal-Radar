@@ -1807,6 +1807,9 @@
     "depths-of-nauvis-21": {
         "text": true
     },
+    "desirable-dirt-paths-21": {
+        "text": true
+    },
     "diesel-locomotive-continued-21": {
         "text": true
     },
@@ -3498,6 +3501,10 @@
     },
     "planet-akularis": {
         "code": true
+    },
+    "planet-belt-portal-21": {
+        "text": true,
+        "thumbnail": true
     },
     "planet-crafter-nauvis": {
         "text": true,
