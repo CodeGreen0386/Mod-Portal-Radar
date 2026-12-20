@@ -2296,6 +2296,10 @@
         "graphics": true,
         "text": true
     },
+    "greifarm": {
+        "text": true,
+        "thumbnail": true
+    },
     "grenade-from-explosives-21": {
         "text": true
     },
