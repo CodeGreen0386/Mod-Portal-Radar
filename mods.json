@@ -1560,6 +1560,9 @@
         "text": true,
         "thumbnail": true
     },
+    "brave-new-world-for-2-0-21": {
+        "text": true
+    },
     "brick-furnaces-21": {
         "text": true
     },
@@ -3072,6 +3075,9 @@
     "maritime-industry": {
         "text": true,
         "thumbnail": true
+    },
+    "mass-entity-replacer-21": {
+        "text": true
     },
     "matts-logistics-updated": {
         "code": true,
