@@ -4427,6 +4427,10 @@
     "slow-and-steady-21": {
         "text": true
     },
+    "slow-fast-21": {
+        "text": true,
+        "thumbnail": true
+    },
     "small-fast-boats": {
         "thumbnail": true
     },
