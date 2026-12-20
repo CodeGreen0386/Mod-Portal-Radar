@@ -6,8 +6,9 @@ on:
     paths:
       - 'mods/**'
 concurrency:
-  group: database
-  queue: max
+  group: generate
+  queue: single
+  cancel-in-progress: true
 permissions:
   contents: write
 jobs:
