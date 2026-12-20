@@ -2666,6 +2666,9 @@
         "code": true,
         "text": true
     },
+    "hub-extensions-21": {
+        "text": true
+    },
     "hydrocarbon-industry": {
         "code": true,
         "text": true
@@ -3364,6 +3367,9 @@
     "objective-chests": {
         "text": true,
         "thumbnail": true
+    },
+    "offshore-pump-require-power-21": {
+        "text": true
     },
     "oil-refinery-2-21": {
         "text": true
