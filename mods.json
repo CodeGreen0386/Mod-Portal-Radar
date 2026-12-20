@@ -1046,6 +1046,9 @@
         "text": true,
         "thumbnail": true
     },
+    "advanced-asteroid-reprocessing-21": {
+        "text": true
+    },
     "advanced-energy": {
         "graphics": true,
         "text": true,
