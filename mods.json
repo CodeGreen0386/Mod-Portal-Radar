@@ -2348,6 +2348,9 @@
     "factory-tweaks": {
         "thumbnail": true
     },
+    "factoryfinder-21": {
+        "text": true
+    },
     "factoryplanner-tweaks": {
         "text": true,
         "thumbnail": true
@@ -3328,6 +3331,9 @@
     },
     "module-swap-advisor": {
         "code": true,
+        "text": true
+    },
+    "modulesui-21": {
         "text": true
     },
     "molybdenum": {
@@ -4992,6 +4998,9 @@
     "wedol-sa-tweaks": {
         "text": true,
         "thumbnail": true
+    },
+    "well-planner-21": {
+        "text": true
     },
     "wellbeing-21": {
         "text": true
