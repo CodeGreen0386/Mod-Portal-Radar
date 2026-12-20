@@ -1615,6 +1615,9 @@
         "graphics": true,
         "thumbnail": true
     },
+    "cannon-turrets-touhma-21": {
+        "text": true
+    },
     "capsule-launcher": {
         "text": true
     },
