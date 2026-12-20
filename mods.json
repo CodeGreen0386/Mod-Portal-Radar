@@ -1943,6 +1943,9 @@
         "text": true,
         "thumbnail": true
     },
+    "dynamic-programmable-train-stop-naming-21": {
+        "text": true
+    },
     "dynamic-rain": {
         "text": true,
         "thumbnail": true
