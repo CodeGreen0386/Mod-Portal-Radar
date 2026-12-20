@@ -2212,6 +2212,9 @@
     "export-researched-technologies-21": {
         "text": true
     },
+    "exportfactoriopediaforllm-21": {
+        "text": true
+    },
     "extended-underground-pipes": {
         "code": true,
         "thumbnail": true
