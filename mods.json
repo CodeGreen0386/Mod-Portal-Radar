@@ -2510,6 +2510,9 @@
         "text": true,
         "thumbnail": true
     },
+    "highlight-rail-signals-21": {
+        "text": true
+    },
     "hive-mind": {
         "graphics": true,
         "text": true,
