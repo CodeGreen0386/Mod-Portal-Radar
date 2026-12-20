@@ -3422,6 +3422,10 @@
     "orbital-construction-supply": {
         "thumbnail": true
     },
+    "orbital-explosive-launcher": {
+        "text": true,
+        "thumbnail": true
+    },
     "ore-feeder": {
         "text": true,
         "thumbnail": true
