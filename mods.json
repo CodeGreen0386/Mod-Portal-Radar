@@ -2745,6 +2745,10 @@
         "code": true,
         "text": true
     },
+    "heat-accumulator20-21": {
+        "text": true,
+        "thumbnail": true
+    },
     "heat_glow_reborn": {
         "text": true,
         "thumbnail": true
@@ -4433,6 +4437,9 @@
     },
     "small-fast-boats": {
         "thumbnail": true
+    },
+    "smart-deconstruction-planner-21": {
+        "text": true
     },
     "smart-train-combinator": {
         "code": true,
