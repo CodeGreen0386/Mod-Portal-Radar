@@ -1,4 +1,7 @@
 {
+    "0-event-trace-21": {
+        "text": true
+    },
     "3D-Factorio": {
         "thumbnail": true
     },
@@ -28,6 +31,9 @@
     "Aquilo_Ofenhocker": {
         "code": true,
         "text": true
+    },
+    "Atlas_ATF": {
+        "thumbnail": true
     },
     "Atmos-Auto-Heal": {
         "code": true,
@@ -89,6 +95,10 @@
     "Bezierio": {
         "code": true,
         "text": true
+    },
+    "BigTechTree": {
+        "text": true,
+        "thumbnail": true
     },
     "Bin-system": {
         "thumbnail": true
@@ -1138,6 +1148,9 @@
     "allowed-modules-21": {
         "text": true
     },
+    "alternate-alert-icons-21": {
+        "text": true
+    },
     "alternative-pentapod-egg-recipe": {
         "thumbnail": true
     },
@@ -1213,6 +1226,10 @@
     },
     "atan-ash-fork": {
         "code": true
+    },
+    "atlas-atf-21": {
+        "text": true,
+        "thumbnail": true
     },
     "atmos_auto_fire": {
         "code": true,
@@ -1478,6 +1495,10 @@
         "text": true,
         "thumbnail": true
     },
+    "bigtechtree-21": {
+        "text": true,
+        "thumbnail": true
+    },
     "bin-system-21": {
         "text": true,
         "thumbnail": true
@@ -1488,10 +1509,16 @@
         "text": true,
         "thumbnail": true
     },
+    "biter-expansion-toggle-21": {
+        "text": true
+    },
     "biter-horror-visuals": {
         "code": true,
         "graphics": true,
         "thumbnail": true
+    },
+    "biter-pet-21": {
+        "text": true
     },
     "biter-resource-farms": {
         "text": true,
@@ -1799,9 +1826,15 @@
     "custom-auog-generator-priority-21": {
         "text": true
     },
+    "custom-map-colors-21": {
+        "text": true
+    },
     "custom-recipe-loader": {
         "code": true,
         "thumbnail": true
+    },
+    "customcolor-21": {
+        "text": true
     },
     "cybersyn2-chinese": {
         "text": true
@@ -2919,6 +2952,9 @@
         "text": true,
         "thumbnail": true
     },
+    "khaoscastinggroup-21": {
+        "text": true
+    },
     "kr-air-purifier-helper-updated": {
         "text": true
     },
@@ -2969,6 +3005,9 @@
     "laser-turret-2-21": {
         "text": true
     },
+    "launch-info-21": {
+        "text": true
+    },
     "lawlzer-enemy-overhaul": {
         "text": true
     },
@@ -3012,6 +3051,9 @@
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "lo-virtual-signals-21": {
+        "text": true
     },
     "loader-120": {
         "text": true,
@@ -3426,6 +3468,9 @@
     "no-undergroundpipes-vulcanus-mod": {
         "thumbnail": true
     },
+    "nocturnal-21": {
+        "text": true
+    },
     "nomad-hive": {
         "code": true,
         "text": true,
@@ -3458,6 +3503,9 @@
         "graphics": true
     },
     "nuclear-fuel-21": {
+        "text": true
+    },
+    "nuclear-icbm-21": {
         "text": true
     },
     "nuclear-program": {
@@ -4258,6 +4306,9 @@
         "code": true,
         "text": true
     },
+    "sen-weather-21": {
+        "text": true
+    },
     "shared-radar": {
         "text": true,
         "thumbnail": true
@@ -4639,6 +4690,9 @@
         "text": true,
         "thumbnail": true
     },
+    "three-module-furnaces-21": {
+        "text": true
+    },
     "tidy-wires": {
         "text": true
     },
@@ -4744,6 +4798,9 @@
     },
     "trains_hit_mech_armor": {
         "code": true
+    },
+    "transformers-21": {
+        "text": true
     },
     "trash-chest-21": {
         "text": true
@@ -4862,6 +4919,9 @@
     "virentis": {
         "graphics": true,
         "thumbnail": true
+    },
+    "visible-gleba-21": {
+        "text": true
     },
     "voiding-chest-21": {
         "text": true
