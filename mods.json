@@ -4233,6 +4233,9 @@
     "trains_hit_mech_armor": {
         "code": true
     },
+    "trash-chest-21": {
+        "text": true
+    },
     "tree-regrow-21": {
         "text": true
     },
