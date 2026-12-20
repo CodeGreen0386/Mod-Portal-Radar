@@ -1135,6 +1135,9 @@
     "alternative-pentapod-egg-recipe": {
         "thumbnail": true
     },
+    "althalin-tib-centrifuge-21": {
+        "text": true
+    },
     "always-firing-flamethrower-turret": {
         "code": true
     },
@@ -1191,6 +1194,9 @@
         "thumbnail": true
     },
     "armored-train-21": {
+        "text": true
+    },
+    "arrowplates-21": {
         "text": true
     },
     "atan-ash-fork": {
@@ -1634,6 +1640,9 @@
         "code": true,
         "thumbnail": true
     },
+    "chronological-platform-order-21": {
+        "text": true
+    },
     "circuit-box": {
         "code": true,
         "text": true,
@@ -1698,6 +1707,9 @@
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "combatrocketrysciencetweak-21": {
+        "text": true
     },
     "compact-roboports-21": {
         "text": true
@@ -1782,6 +1794,15 @@
     "default-quickbar": {
         "text": true,
         "thumbnail": true
+    },
+    "depths-of-nauvis-21": {
+        "text": true
+    },
+    "diesel-locomotive-continued-21": {
+        "text": true
+    },
+    "diesel-locomotive-ic125-21": {
+        "text": true
     },
     "diggy": {
         "text": true,
@@ -1908,6 +1929,9 @@
     "dynamic-underground-pipe-length": {
         "code": true
     },
+    "early-bulk-inserter-for-py-21": {
+        "text": true
+    },
     "early-drones-defence": {
         "text": true,
         "thumbnail": true
@@ -1958,6 +1982,9 @@
     },
     "electromagnetic-plant-boost": {
         "code": true,
+        "text": true
+    },
+    "elevated-steel-pipes-fork-21": {
         "text": true
     },
     "endless-resources-refilled": {
@@ -2261,11 +2288,20 @@
         "code": true,
         "text": true
     },
+    "fishing-dock-21": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "fishteroids-21": {
         "text": true
     },
     "fixed-24x28-resource-patches": {
         "thumbnail": true
+    },
+    "fixingrecipes-21": {
+        "text": true
     },
     "flip-thruster-fluid": {
         "thumbnail": true
@@ -2284,6 +2320,9 @@
     "fluid-heat-dissipation": {
         "text": true,
         "thumbnail": true
+    },
+    "fluid-trains-continued-21": {
+        "text": true
     },
     "fluid-wagon-alignment-helper-21": {
         "text": true
@@ -2385,6 +2424,12 @@
     "global-storage": {
         "text": true,
         "thumbnail": true
+    },
+    "glutenfree-core-fragment-processing-21": {
+        "text": true
+    },
+    "glutenfree-se-addon-power-pole-subtile-snapper-21": {
+        "text": true
     },
     "golden-tiles": {
         "code": true
@@ -2688,6 +2733,9 @@
         "code": true,
         "thumbnail": true
     },
+    "janus-reshifted-21": {
+        "text": true
+    },
     "jatz-distribution": {
         "code": true,
         "graphics": true,
@@ -2726,6 +2774,9 @@
     },
     "k2-science-flasks": {
         "code": true,
+        "text": true
+    },
+    "k2-spaced-out-tier4-modules-support-21": {
         "text": true
     },
     "k2-standalone-balance": {
@@ -2815,6 +2866,9 @@
         "code": true,
         "text": true
     },
+    "linox-foundry-fix-21": {
+        "text": true
+    },
     "linox": {
         "graphics": true
     },
@@ -2844,6 +2898,9 @@
     "local-build-grid": {
         "text": true,
         "thumbnail": true
+    },
+    "loginetchannels-21": {
+        "text": true
     },
     "logistic-craft-status": {
         "text": true,
@@ -2897,6 +2954,9 @@
         "code": true,
         "text": true
     },
+    "machines-wait-for-modules-21": {
+        "text": true
+    },
     "macroprocessor": {
         "code": true,
         "text": true,
@@ -2946,6 +3006,9 @@
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "merging-chests-aai-reskin-21": {
+        "text": true
     },
     "metallic-asteroid-yield-21": {
         "text": true
@@ -3101,6 +3164,9 @@
     "mortillary": {
         "text": true,
         "thumbnail": true
+    },
+    "moshine-space-trains-21": {
+        "text": true
     },
     "mts-dimension-warp": {
         "code": true,
@@ -3423,6 +3489,9 @@
     "planet-quadromire": {
         "code": true
     },
+    "planet-request-group-21": {
+        "text": true
+    },
     "planet-start-selector": {
         "text": true,
         "thumbnail": true
@@ -3473,6 +3542,10 @@
     "player-queue": {
         "text": true
     },
+    "plutonium-filtering-21": {
+        "text": true,
+        "thumbnail": true
+    },
     "pneumatic-transport-pipes": {
         "code": true,
         "graphics": true
@@ -3500,6 +3573,9 @@
         "thumbnail": true
     },
     "pollution-recolour-21": {
+        "text": true
+    },
+    "pollution-tool-21": {
         "text": true
     },
     "pongo-hyper-convoyeurs": {
@@ -3574,6 +3650,9 @@
         "text": true,
         "thumbnail": true
     },
+    "py-tile-yield-boost-21": {
+        "text": true
+    },
     "pyColdChainLogistics": {
         "text": true
     },
@@ -3581,6 +3660,9 @@
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "pyfuelmixer-21": {
+        "text": true
     },
     "pylights": {
         "code": true,
@@ -3860,6 +3942,12 @@
         "text": true,
         "thumbnail": true
     },
+    "rotatablefloorlamps-21": {
+        "text": true
+    },
+    "rs-print-combinator-21": {
+        "text": true
+    },
     "rt-light-bot-start": {
         "graphics": true,
         "thumbnail": true
@@ -3881,6 +3969,9 @@
     "salvo-projectile-effects": {
         "text": true,
         "thumbnail": true
+    },
+    "sand-seas-of-arig-21": {
+        "text": true
     },
     "sanity-check": {
         "text": true,
@@ -3975,6 +4066,9 @@
         "graphics": true,
         "text": true,
         "thumbnail": true
+    },
+    "ship-tabs-21": {
+        "text": true
     },
     "shixi-chinese": {
         "thumbnail": true
@@ -4107,6 +4201,9 @@
         "text": true,
         "thumbnail": true
     },
+    "space-platform-graveyard-21": {
+        "text": true
+    },
     "space-platform-robots": {
         "thumbnail": true
     },
@@ -4167,6 +4264,9 @@
         "text": true,
         "thumbnail": true
     },
+    "spoiled-trenches-of-fulgora-21": {
+        "text": true
+    },
     "spoiling_science": {
         "thumbnail": true
     },
@@ -4201,6 +4301,9 @@
     "stats-bar-ultimate": {
         "text": true,
         "thumbnail": true
+    },
+    "steam-locomotive-continued-21": {
+        "text": true
     },
     "steam-power-planner": {
         "text": true,
@@ -4245,6 +4348,9 @@
         "thumbnail": true
     },
     "survival-gear-21": {
+        "text": true
+    },
+    "talandars-cargo-ships-tweaks-21": {
         "text": true
     },
     "tanvec-ai-cn": {
@@ -4392,6 +4498,9 @@
     },
     "train-shortage-builder-link": {
         "thumbnail": true
+    },
+    "train-speed-limits-21": {
+        "text": true
     },
     "train-station-history": {
         "text": true,
@@ -4622,6 +4731,9 @@
         "thumbnail": false
     },
     "xmas-factory": {
+        "text": true
+    },
+    "yi-tech-tree-extravanilla-21": {
         "text": true
     },
     "yi_engines": {
