@@ -1532,6 +1532,9 @@
         "code": true,
         "text": true
     },
+    "builder-bot-start-21": {
+        "text": true
+    },
     "bulk-materials": {
         "code": true,
         "thumbnail": true
