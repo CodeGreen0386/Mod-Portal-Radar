@@ -3944,6 +3944,9 @@
     "simple-calculator": {
         "code": true
     },
+    "simple-fish-smoking-21": {
+        "text": true
+    },
     "simple-pole-lights": {
         "text": true,
         "thumbnail": true
