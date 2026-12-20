@@ -3271,6 +3271,9 @@
     "name-lists-21": {
         "text": true
     },
+    "naufulglebunusilo-21": {
+        "text": true
+    },
     "nautical_map": {
         "graphics": true,
         "thumbnail": true
@@ -3614,6 +3617,9 @@
     "planetary-pipes": {
         "text": true,
         "thumbnail": true
+    },
+    "planetary-quality-resources-21": {
+        "text": true
     },
     "planetfall-intermediates-21": {
         "text": true
