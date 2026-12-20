@@ -1813,6 +1813,9 @@
         "text": true,
         "thumbnail": true
     },
+    "demolisher-rework-21": {
+        "text": true
+    },
     "depths-of-nauvis-21": {
         "text": true
     },
@@ -2074,6 +2077,9 @@
     },
     "everything-explodes": {
         "code": true
+    },
+    "everything-spoilage-21": {
+        "text": true
     },
     "evolution-based-on-research-sa-21": {
         "text": true,
