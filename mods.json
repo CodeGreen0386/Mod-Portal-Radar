@@ -3755,6 +3755,10 @@
     "seablock-2-fixed": {
         "text": true
     },
+    "second-shift": {
+        "thumbnail": true,
+        "other": true
+    },
     "self-expanding-blueprints": {
         "code": true,
         "text": true,
