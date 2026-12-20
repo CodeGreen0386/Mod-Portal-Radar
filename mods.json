@@ -2266,6 +2266,9 @@
         "thumbnail": true,
         "other": true
     },
+    "factorio-prometheus-exporter-21": {
+        "text": true
+    },
     "factorio-reach-21": {
         "text": true
     },
