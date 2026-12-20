@@ -2733,6 +2733,10 @@
         "text": true,
         "thumbnail": true
     },
+    "logistic-craft-status": {
+        "text": true,
+        "thumbnail": true
+    },
     "logistic-formulas": {
         "text": true,
         "thumbnail": true
