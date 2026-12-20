@@ -3661,6 +3661,10 @@
         "code": true,
         "text": true
     },
+    "robot-charging-controller": {
+        "graphics": true,
+        "thumbnail": true
+    },
     "robotworld-continued-realk": {
         "code": true,
         "text": true
