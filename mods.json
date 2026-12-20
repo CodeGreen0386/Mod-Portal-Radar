@@ -2065,6 +2065,9 @@
         "thumbnail": true,
         "other": true
     },
+    "factorio-reach-21": {
+        "text": true
+    },
     "factorio-research-queue-for-space_age": {
         "thumbnail": true
     },
