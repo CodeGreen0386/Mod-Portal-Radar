@@ -1070,6 +1070,9 @@
         "text": true,
         "thumbnail": true
     },
+    "advanced-robots-21": {
+        "text": true
+    },
     "aether-architect": {
         "code": true,
         "text": true,
