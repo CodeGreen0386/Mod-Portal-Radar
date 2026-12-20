@@ -1838,6 +1838,9 @@
         "text": true,
         "thumbnail": true
     },
+    "distribution-request-planner-21": {
+        "text": true
+    },
     "divisor_tres_vias": {
         "graphics": true,
         "text": true,
