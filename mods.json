@@ -4018,7 +4018,8 @@
         "text": true
     },
     "tanvec-ai-cn": {
-        "text": true
+        "text": true,
+        "thumbnail": true
     },
     "taxitrain": {
         "thumbnail": true
