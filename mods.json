@@ -2041,6 +2041,9 @@
         "code": true,
         "text": true
     },
+    "elevated-space-pipes-21": {
+        "text": true
+    },
     "elevated-steel-pipes-fork-21": {
         "text": true
     },
@@ -2440,6 +2443,9 @@
     "friendly-bug-map": {
         "text": true,
         "thumbnail": true
+    },
+    "frost-biters-aquilo-fix-21": {
+        "text": true
     },
     "fulgora-rail-world": {
         "thumbnail": true
