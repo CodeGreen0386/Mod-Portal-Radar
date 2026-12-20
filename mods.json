@@ -1584,6 +1584,10 @@
         "code": true,
         "text": true
     },
+    "chain-planner": {
+        "text": true,
+        "thumbnail": true
+    },
     "character-control": {
         "code": true,
         "graphics": true,
