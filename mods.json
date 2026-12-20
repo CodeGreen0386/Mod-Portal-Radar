@@ -2826,6 +2826,9 @@
         "text": true,
         "thumbnail": true
     },
+    "manual-chest-sort-21": {
+        "text": true
+    },
     "maraxsis-quality-balance": {
         "thumbnail": true
     },
