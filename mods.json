@@ -1999,6 +1999,10 @@
     "drill-planner": {
         "text": true
     },
+    "drilly": {
+        "text": true,
+        "thumbnail": true
+    },
     "drox-regenerative-walls-21": {
         "text": true
     },
