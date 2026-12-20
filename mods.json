@@ -2296,6 +2296,9 @@
         "text": true,
         "thumbnail": true
     },
+    "ghost-warnings-21": {
+        "text": true
+    },
     "gizmod-overhaul": {
         "thumbnail": true
     },
