@@ -1999,6 +1999,10 @@
     "drill-planner": {
         "text": true
     },
+    "drilly-21": {
+        "text": true,
+        "thumbnail": true
+    },
     "drilly": {
         "text": true,
         "thumbnail": true
