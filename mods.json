@@ -1687,6 +1687,9 @@
         "text": true,
         "thumbnail": true
     },
+    "compact-roboports-21": {
+        "text": true
+    },
     "companion-drones-luan": {
         "graphics": true,
         "text": true,
