@@ -1590,6 +1590,9 @@
         "code": true,
         "thumbnail": true
     },
+    "burner-everything-21": {
+        "text": true
+    },
     "cadmium": {
         "graphics": true,
         "text": true,
