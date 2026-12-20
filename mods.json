@@ -4742,6 +4742,10 @@
     "wdm-floor-tooltips": {
         "thumbnail": true
     },
+    "weapon-quality-21": {
+        "text": true,
+        "thumbnail": true
+    },
     "weapons-and-equipment-expanded": {
         "graphics": true,
         "thumbnail": true
