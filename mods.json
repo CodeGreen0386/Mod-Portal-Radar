@@ -416,6 +416,8 @@
         "thumbnail": true
     },
     "Pennywise_Deepworks": {
+        "graphics": true,
+        "text": true,
         "thumbnail": true
     },
     "Pennywise_Omni_Sorter": {
