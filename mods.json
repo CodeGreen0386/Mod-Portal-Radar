@@ -2801,6 +2801,9 @@
         "text": true,
         "thumbnail": true
     },
+    "jd-speed-limits-21": {
+        "text": true
+    },
     "journey-chest": {
         "code": true,
         "thumbnail": true
@@ -4683,6 +4686,9 @@
     },
     "upcycler-planner": {
         "code": true,
+        "text": true
+    },
+    "upgradeable-quality-21": {
         "text": true
     },
     "ups-guard": {
