@@ -1563,6 +1563,9 @@
     "brave-new-world-for-2-0-21": {
         "text": true
     },
+    "breaktime-21": {
+        "text": true
+    },
     "brick-furnaces-21": {
         "text": true
     },
@@ -3558,6 +3561,9 @@
     "phosphorus": {
         "text": true,
         "thumbnail": true
+    },
+    "piezoelectric-floor-21": {
+        "text": true
     },
     "pipe-draw": {
         "thumbnail": true
