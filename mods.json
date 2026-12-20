@@ -1091,6 +1091,11 @@
     "ai-coworker": {
         "thumbnail": true
     },
+    "ai-engineer-nayfall": {
+        "text": true,
+        "thumbnail": true,
+        "other": true
+    },
     "ai-engineer": {
         "code": true,
         "thumbnail": true
