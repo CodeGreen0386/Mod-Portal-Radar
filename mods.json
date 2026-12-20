@@ -2325,6 +2325,9 @@
         "text": true,
         "thumbnail": true
     },
+    "global-multiplier-21": {
+        "text": true
+    },
     "global-storage": {
         "text": true,
         "thumbnail": true
