@@ -2606,6 +2606,9 @@
         "code": true,
         "thumbnail": true
     },
+    "k2so-turret-range": {
+        "thumbnail": true
+    },
     "k2so_big_roboports": {
         "text": true,
         "thumbnail": true
