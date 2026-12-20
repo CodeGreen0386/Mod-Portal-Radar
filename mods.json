@@ -1788,6 +1788,9 @@
         "text": true,
         "thumbnail": true
     },
+    "concrete-walls-21": {
+        "text": true
+    },
     "concretexture-21": {
         "text": true
     },
@@ -4423,6 +4426,10 @@
     },
     "simplespeedcontrol-21": {
         "text": true
+    },
+    "simplycalculator-21": {
+        "text": true,
+        "thumbnail": true
     },
     "skip-queuing-prerequisites-21": {
         "text": true
