@@ -1180,6 +1180,10 @@
         "text": true,
         "thumbnail": true
     },
+    "area-lamps": {
+        "text": true,
+        "thumbnail": true
+    },
     "atan-ash-fork": {
         "code": true
     },
