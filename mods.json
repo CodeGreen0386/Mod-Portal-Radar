@@ -4245,6 +4245,9 @@
         "text": true,
         "thumbnail": true
     },
+    "turret-library-21": {
+        "text": true
+    },
     "tweaked-computers": {
         "code": true,
         "text": true
