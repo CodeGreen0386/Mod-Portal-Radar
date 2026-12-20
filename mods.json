@@ -1129,6 +1129,9 @@
         "text": true,
         "thumbnail": true
     },
+    "allowed-modules-21": {
+        "text": true
+    },
     "alternative-pentapod-egg-recipe": {
         "thumbnail": true
     },
@@ -1532,6 +1535,12 @@
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "brick-furnaces-21": {
+        "text": true
+    },
+    "brick-rails-21": {
+        "text": true
     },
     "broken-belts": {
         "code": true,
@@ -2237,6 +2246,9 @@
         "code": true,
         "text": true
     },
+    "fishteroids-21": {
+        "text": true
+    },
     "fixed-24x28-resource-patches": {
         "thumbnail": true
     },
@@ -2303,6 +2315,9 @@
         "code": true,
         "text": true
     },
+    "ghost-configuration-21": {
+        "text": true
+    },
     "ghost-filler": {
         "text": true,
         "thumbnail": true
@@ -2332,6 +2347,9 @@
     "gleba-myco-power": {
         "thumbnail": true
     },
+    "gleba-trees-grow-faster-21": {
+        "text": true
+    },
     "global-machine-chaining": {
         "code": true,
         "text": true,
@@ -2350,6 +2368,9 @@
     "grand-upgrades-mk": {
         "text": true,
         "thumbnail": true
+    },
+    "great-modules-by-4man-21": {
+        "text": true
     },
     "gregtorio-continued": {
         "code": true,
@@ -2574,6 +2595,9 @@
         "text": true
     },
     "infinite-train-research-21": {
+        "text": true
+    },
+    "infinite-turret-research-21": {
         "text": true
     },
     "inicio_rapido": {
@@ -2847,6 +2871,9 @@
         "code": true,
         "text": true,
         "thumbnail": true
+    },
+    "maft-thrusters-21": {
+        "text": true
     },
     "magic-science-chest-optimized": {
         "code": true,
@@ -4110,6 +4137,9 @@
     "stock-quality-upgrader": {
         "text": true
     },
+    "stone-from-oxide-21": {
+        "text": true
+    },
     "stone-melting-21": {
         "text": true
     },
@@ -4351,6 +4381,9 @@
     "unified-chem-plant": {
         "text": true
     },
+    "unlimited-resources-global-21": {
+        "text": true
+    },
     "upcycler-planner": {
         "code": true,
         "text": true
@@ -4565,6 +4598,9 @@
         "graphics": true,
         "text": true,
         "thumbnail": true
+    },
+    "zfuel-group-21": {
+        "text": true
     },
     "zz-qol-editor": {
         "thumbnail": true
