@@ -4498,6 +4498,13 @@
     "solar-calculator": {
         "text": true
     },
+    "solarpunk": {
+        "audio": true,
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "solarsystemplusplus": {
         "code": true
     },
