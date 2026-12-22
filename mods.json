@@ -138,6 +138,10 @@
         "code": true,
         "thumbnail": true
     },
+    "Communal_Comforts": {
+        "code": true,
+        "text": true
+    },
     "Compatibility-Mod-5D-and-bobsassembly": {
         "thumbnail": true
     },
