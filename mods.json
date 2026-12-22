@@ -170,6 +170,9 @@
         "text": true,
         "thumbnail": true
     },
+    "DeleteBiters": {
+        "thumbnail": true
+    },
     "DuHLibs": {
         "thumbnail": true
     },
