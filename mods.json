@@ -4821,6 +4821,10 @@
         "text": true,
         "thumbnail": true
     },
+    "train-construct-ltn": {
+        "text": true,
+        "thumbnail": true
+    },
     "train-construct": {
         "text": true,
         "thumbnail": true
