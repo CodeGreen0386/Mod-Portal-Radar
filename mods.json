@@ -130,6 +130,10 @@
     "CheaperCoalSynthesis": {
         "text": true
     },
+    "Chopbot": {
+        "code": true,
+        "text": true
+    },
     "Citify": {
         "code": true,
         "thumbnail": true
