@@ -5193,6 +5193,11 @@
     "zfuel-group-21": {
         "text": true
     },
+    "zooom-updated": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "zz-qol-editor": {
         "thumbnail": true
     },
