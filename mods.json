@@ -3371,6 +3371,10 @@
     "modular-turret-repeatables-21": {
         "text": true
     },
+    "module-merge-updated": {
+        "text": true,
+        "thumbnail": true
+    },
     "module-swap-advisor": {
         "code": true,
         "text": true
