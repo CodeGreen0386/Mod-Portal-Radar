@@ -4993,6 +4993,10 @@
     "trainConstructionSiteManager": {
         "text": true
     },
+    "trainio": {
+        "text": true,
+        "thumbnail": true
+    },
     "trains_hit_mech_armor": {
         "code": true
     },
