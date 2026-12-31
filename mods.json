@@ -3773,6 +3773,9 @@
         "code": true,
         "text": true
     },
+    "nuclearfuelstack-21": {
+        "text": true
+    },
     "nulla-cerys-radiation-fix": {
         "thumbnail": true
     },
