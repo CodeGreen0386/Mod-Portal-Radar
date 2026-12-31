@@ -181,6 +181,10 @@
     "DeleteBiters": {
         "thumbnail": true
     },
+    "Dequalitier": {
+        "graphics": true,
+        "thumbnail": true
+    },
     "DuHLibs": {
         "thumbnail": true
     },
