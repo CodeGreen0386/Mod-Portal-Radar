@@ -1745,6 +1745,10 @@
         "text": true,
         "thumbnail": true
     },
+    "castra-prime": {
+        "code": true,
+        "text": true
+    },
     "cbs-electric-steel-furnace": {
         "graphics": true,
         "thumbnail": true
