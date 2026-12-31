@@ -3942,6 +3942,9 @@
     "power-charger-21": {
         "text": true
     },
+    "power-grid-comb-mavs-fork": {
+        "code": true
+    },
     "power-grid-comb-optimizer": {
         "text": true,
         "thumbnail": true
