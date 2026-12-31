@@ -2446,6 +2446,11 @@
         "text": true,
         "thumbnail": true
     },
+    "fewer-clicks": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "fiber-optics": {
         "code": true,
         "graphics": true,
