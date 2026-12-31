@@ -4720,6 +4720,11 @@
         "text": true,
         "thumbnail": true
     },
+    "splatter_guard_remastered": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "split_tank": {
         "graphics": true,
         "thumbnail": true
