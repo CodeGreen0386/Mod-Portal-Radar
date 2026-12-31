@@ -1804,6 +1804,11 @@
     "combatrocketrysciencetweak-21": {
         "text": true
     },
+    "compact-fluid-handling": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "compact-roboports-21": {
         "text": true
     },
