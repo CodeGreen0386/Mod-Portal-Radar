@@ -2819,6 +2819,9 @@
         "text": true,
         "thumbnail": true
     },
+    "heat-inserter-new": {
+        "code": true
+    },
     "heat_glow_reborn": {
         "text": true,
         "thumbnail": true
