@@ -4055,6 +4055,10 @@
     "pyfuelmixer-21": {
         "text": true
     },
+    "pyhardmode": {
+        "code": true,
+        "text": true
+    },
     "pylights": {
         "code": true,
         "graphics": true,
