@@ -261,6 +261,10 @@
         "text": true,
         "thumbnail": true
     },
+    "FastRocketSiloLaunch": {
+        "text": true,
+        "thumbnail": true
+    },
     "FilterHelperExt": {
         "text": true
     },
