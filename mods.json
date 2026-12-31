@@ -1373,6 +1373,9 @@
     "belt-draw": {
         "thumbnail": true
     },
+    "belt-quality-21": {
+        "text": true
+    },
     "belt-quality-speed": {
         "text": true,
         "thumbnail": true
