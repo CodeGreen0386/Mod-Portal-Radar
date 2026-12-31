@@ -3170,6 +3170,10 @@
         "code": true,
         "thumbnail": true
     },
+    "lordodin_disable_creative": {
+        "text": true,
+        "thumbnail": true
+    },
     "lordodin_no_drains": {
         "text": true,
         "thumbnail": true
