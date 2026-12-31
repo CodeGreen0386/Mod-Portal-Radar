@@ -4321,6 +4321,9 @@
         "text": true,
         "thumbnail": true
     },
+    "rail-layer-21": {
+        "text": true
+    },
     "rail-signal-planner": {
         "text": true,
         "thumbnail": true
