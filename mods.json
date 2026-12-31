@@ -1289,6 +1289,11 @@
         "text": true,
         "thumbnail": true
     },
+    "attack-pip": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "auto-build-and-deconstruct": {
         "text": true,
         "thumbnail": true
