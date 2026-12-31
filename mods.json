@@ -3851,6 +3851,9 @@
         "text": true,
         "thumbnail": true
     },
+    "plutonium_rebalance": {
+        "thumbnail": true
+    },
     "pneumatic-transport-pipes": {
         "code": true,
         "graphics": true
