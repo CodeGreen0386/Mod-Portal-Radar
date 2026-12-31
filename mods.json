@@ -3128,6 +3128,10 @@
     "lo-virtual-signals-21": {
         "text": true
     },
+    "lo_weapons_fix": {
+        "text": true,
+        "thumbnail": true
+    },
     "loader-120": {
         "text": true,
         "thumbnail": true
