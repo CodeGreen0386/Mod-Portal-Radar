@@ -4592,6 +4592,9 @@
         "text": true,
         "thumbnail": true
     },
+    "skewer_planet_vesta_assets": {
+        "graphics": true
+    },
     "skip-queuing-prerequisites-21": {
         "text": true
     },
