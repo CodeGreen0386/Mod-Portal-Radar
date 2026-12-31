@@ -2212,6 +2212,9 @@
     "electric-train": {
         "text": true
     },
+    "electromagnetic-machine-gun-turret-21": {
+        "text": true
+    },
     "electromagnetic-plant-boost": {
         "code": true,
         "text": true
