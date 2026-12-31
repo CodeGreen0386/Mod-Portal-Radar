@@ -1842,6 +1842,10 @@
         "text": true,
         "thumbnail": true
     },
+    "concrete-lamppost-continued": {
+        "code": true,
+        "thumbnail": true
+    },
     "concrete-walls-21": {
         "text": true
     },
