@@ -1239,6 +1239,10 @@
         "text": true,
         "thumbnail": true
     },
+    "arig-beyond-belts-rebalance": {
+        "code": true,
+        "text": true
+    },
     "armored-train-21": {
         "text": true
     },
@@ -5014,6 +5018,10 @@
         "text": true
     },
     "upgradeable-quality-21": {
+        "text": true
+    },
+    "upgraded-pumps": {
+        "code": true,
         "text": true
     },
     "ups-guard": {
