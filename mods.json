@@ -3451,6 +3451,10 @@
         "text": true,
         "thumbnail": true
     },
+    "mobile-platform": {
+        "text": true,
+        "thumbnail": true
+    },
     "modern-bulk-rail-loader-pooled": {
         "text": true
     },
