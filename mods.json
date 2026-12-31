@@ -4931,6 +4931,11 @@
         "text": true,
         "thumbnail": true
     },
+    "surfexp_gateways": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "surveyor": {
         "text": true,
         "thumbnail": true
