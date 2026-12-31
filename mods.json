@@ -3566,6 +3566,11 @@
         "code": true,
         "text": true
     },
+    "multi-engineer-space-age": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "multi-team-support": {
         "code": true,
         "text": true,
