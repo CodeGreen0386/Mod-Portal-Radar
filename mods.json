@@ -1777,6 +1777,9 @@
         "code": true,
         "thumbnail": true
     },
+    "chemical-plant-2": {
+        "text": true
+    },
     "chronological-platform-order-21": {
         "text": true
     },
