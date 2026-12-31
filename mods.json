@@ -4073,6 +4073,12 @@
         "text": true,
         "thumbnail": true
     },
+    "py-long-wagons": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "py-tile-yield-boost-21": {
         "text": true
     },
