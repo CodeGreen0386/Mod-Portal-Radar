@@ -3784,6 +3784,10 @@
         "text": true,
         "thumbnail": true
     },
+    "palans-tweaks": {
+        "text": true,
+        "thumbnail": true
+    },
     "parallel-research-lanes": {
         "text": true,
         "thumbnail": true
