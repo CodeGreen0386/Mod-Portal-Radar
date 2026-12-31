@@ -4796,6 +4796,10 @@
         "text": true,
         "thumbnail": true
     },
+    "surveyor": {
+        "text": true,
+        "thumbnail": true
+    },
     "survival-gear-21": {
         "text": true
     },
