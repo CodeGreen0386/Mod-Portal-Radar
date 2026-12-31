@@ -3098,6 +3098,11 @@
     "khaoscastinggroup-21": {
         "text": true
     },
+    "killm": {
+        "text": true,
+        "thumbnail": true,
+        "other": true
+    },
     "kr-air-purifier-helper-updated": {
         "text": true
     },
@@ -3768,6 +3773,11 @@
     },
     "orrery": {
         "code": true
+    },
+    "otto": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
     },
     "overweight-rockets": {
         "thumbnail": true
