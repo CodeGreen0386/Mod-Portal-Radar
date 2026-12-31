@@ -2625,6 +2625,11 @@
         "code": true,
         "text": true
     },
+    "friday-facts-that-never-were": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "friendly-bug-map": {
         "text": true,
         "thumbnail": true
