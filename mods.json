@@ -1859,6 +1859,9 @@
     "control-your-rods-fork": {
         "text": true
     },
+    "control-your-steam": {
+        "text": true
+    },
     "control-your-uranium": {
         "text": true
     },
@@ -4064,6 +4067,12 @@
         "text": true,
         "thumbnail": true
     },
+    "py-electric-traction": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "py-tile-yield-boost-21": {
         "text": true
     },
@@ -5070,6 +5079,12 @@
     },
     "underground-power-lines-zars-fork": {
         "code": true,
+        "text": true,
+        "thumbnail": true
+    },
+    "underground-train-depot": {
+        "code": true,
+        "graphics": true,
         "text": true,
         "thumbnail": true
     },
