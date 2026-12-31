@@ -515,6 +515,10 @@
         "text": true,
         "thumbnail": true
     },
+    "Real-Time-Played": {
+        "text": true,
+        "thumbnail": true
+    },
     "RealisticArtilleryShells": {
         "text": true
     },
