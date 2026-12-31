@@ -5029,6 +5029,12 @@
     "train-trashtalk-21": {
         "text": true
     },
+    "train-workshop": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "trainConstructionSiteFork": {
         "code": true,
         "text": true
