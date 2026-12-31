@@ -2653,6 +2653,7 @@
         "thumbnail": true
     },
     "glassworks-vanilla": {
+        "graphics": true,
         "text": true,
         "thumbnail": true
     },
