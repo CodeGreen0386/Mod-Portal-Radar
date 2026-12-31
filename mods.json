@@ -2965,6 +2965,10 @@
     "incendiary-arsenal": {
         "thumbnail": true
     },
+    "industrial-flywheels": {
+        "graphics": true,
+        "text": true
+    },
     "industrial-logistics": {
         "thumbnail": true
     },
