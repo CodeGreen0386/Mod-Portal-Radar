@@ -2908,6 +2908,9 @@
         "text": true,
         "thumbnail": true
     },
+    "heating-coils-21": {
+        "text": true
+    },
     "heavy_cannon_turret": {
         "thumbnail": true
     },
