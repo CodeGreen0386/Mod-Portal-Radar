@@ -188,6 +188,9 @@
     "DuHLibs": {
         "thumbnail": true
     },
+    "DumpEntitiesPlanner": {
+        "thumbnail": true
+    },
     "E-Tech": {
         "text": true,
         "thumbnail": true
