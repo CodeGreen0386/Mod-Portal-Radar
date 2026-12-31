@@ -3780,6 +3780,10 @@
     "oxygen_survival_climate": {
         "thumbnail": true
     },
+    "palan-wire-conditions": {
+        "text": true,
+        "thumbnail": true
+    },
     "parallel-research-lanes": {
         "text": true,
         "thumbnail": true
