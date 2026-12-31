@@ -551,6 +551,9 @@
         "text": true,
         "thumbnail": true
     },
+    "SchallAoP-Compat": {
+        "code": true
+    },
     "Scrap-Select-BY-Alex": {
         "text": true,
         "thumbnail": true
