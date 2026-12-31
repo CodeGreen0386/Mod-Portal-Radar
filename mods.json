@@ -1941,6 +1941,10 @@
     "declutter-crafting-21": {
         "text": true
     },
+    "dectorio-compatibility-fixes": {
+        "code": true,
+        "thumbnail": true
+    },
     "deep-underground-belt-2-21": {
         "text": true
     },
