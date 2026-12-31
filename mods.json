@@ -1869,6 +1869,10 @@
     "control-your-uranium": {
         "text": true
     },
+    "cosy-enemies": {
+        "code": true,
+        "thumbnail": true
+    },
     "craft-under-mouse-21": {
         "text": true
     },
