@@ -4347,6 +4347,12 @@
         "text": true,
         "thumbnail": true
     },
+    "rail-founders-orion": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "rail-layer-21": {
         "text": true
     },
