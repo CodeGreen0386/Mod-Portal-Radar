@@ -1902,6 +1902,12 @@
     "control-your-uranium": {
         "text": true
     },
+    "corporate-contracts": {
+        "code": true,
+        "graphics": true,
+        "text": true,
+        "thumbnail": true
+    },
     "corrundum-ups-patch": {
         "code": true,
         "text": true
