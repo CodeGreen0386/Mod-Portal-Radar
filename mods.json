@@ -404,6 +404,10 @@
     "Nanobots3": {
         "text": true
     },
+    "Naughty_List": {
+        "code": true,
+        "text": true
+    },
     "OCs_ammo_casting": {
         "text": true,
         "thumbnail": true
