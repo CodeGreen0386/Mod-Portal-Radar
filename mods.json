@@ -4342,6 +4342,11 @@
         "text": true,
         "thumbnail": true
     },
+    "rail-founders-mining": {
+        "code": true,
+        "text": true,
+        "thumbnail": true
+    },
     "rail-layer-21": {
         "text": true
     },
